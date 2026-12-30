@@ -83,6 +83,33 @@ test('combined totals from example recipes stay marked', () => {
   assert.match(formatShoppingList(entries), /- 22 x Dreamfoil \(example data\)/);
 });
 
+test('Elixir of the Mongoose and Flask of Petrification', () => {
+  const mongoose = alchemy.recipes.find((r) => r.id === 'elixir-of-the-mongoose');
+  const stone = alchemy.recipes.find((r) => r.id === 'flask-of-petrification');
+  assert.deepEqual(totals(mongoose, 1), [
+    ['Mountain Silversage', 2],
+    ['Plaguebloom', 2],
+    ['Crystal Vial', 1],
+  ]);
+  assert.deepEqual(totals(stone, 1), [
+    ['Black Lotus', 1],
+    ['Mountain Silversage', 10],
+    ['Stonescale Oil', 30],
+    ['Crystal Vial', 1],
+  ]);
+  const rows = combineMaterials([
+    { recipe: mongoose, quantity: 5 },
+    { recipe: stone, quantity: 2 },
+  ]);
+  assert.deepEqual(rows.map((m) => [m.name, m.total]), [
+    ['Mountain Silversage', 30],
+    ['Plaguebloom', 10],
+    ['Crystal Vial', 7],
+    ['Black Lotus', 2],
+    ['Stonescale Oil', 60],
+  ]);
+});
+
 test('quantity must be a whole number in range', () => {
   assert.equal(parseQuantity('12'), 12);
   assert.equal(parseQuantity('9999'), 9999);
@@ -105,7 +132,7 @@ test('recipes are example data unless confirmed', () => {
 test('search and grouping', () => {
   assert.ok(filterRecipes(alchemy.recipes, 'gromsblood').some((r) => r.id === 'flask-of-the-titans'));
   assert.equal(filterRecipes(alchemy.recipes, 'zzz').length, 0);
-  assert.deepEqual(groupRecipes(alchemy.recipes).map((g) => g.category), ['Flasks', 'Potions']);
+  assert.deepEqual(groupRecipes(alchemy.recipes).map((g) => g.category), ['Flasks', 'Potions', 'Elixirs']);
 });
 
 test('recipe data is well formed', () => {

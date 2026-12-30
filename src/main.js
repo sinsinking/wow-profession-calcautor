@@ -220,7 +220,7 @@ function buildCard(entry, index) {
     recipe.requires ? t.requires(l.requires(profession, recipe.requires)) : null,
   ]
     .filter(Boolean)
-    .forEach((part, i) => meta.append(i ? ' · ' : '', el('span', { className: 'nowrap', textContent: part })));
+    .forEach((part, i) => meta.append(i ? ' · ' : '', el('span', { textContent: part })));
 
   const remove = button('remove', '×', t.remove(name), () => {
     removeEntry(entry);

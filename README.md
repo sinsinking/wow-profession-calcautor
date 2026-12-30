@@ -68,6 +68,8 @@ The Alchemy recipes were checked on 30 December 2026 against two databases built
 - [The Forever Era](https://theforeverera.com/en/recipes/alchemy/) (client build 1.60.1.71542)
 - [ForeverDB](https://foreverdb.net/profession/alchemy) (client build 1.60.1.71619)
 
+Elixir of the Mongoose and Flask of Petrification were also checked against Endgame Tools and the client's `SpellReagents` table. Flask of Petrification's Philosopher's Stone requirement comes from ForeverDB, Endgame Tools and the client's `SpellTotems` table.
+
 The Traditional Chinese names come from [The Forever Era's zh-tw pages](https://theforeverera.com/zh-tw/recipes/alchemy/), which use the client's official names, and match [Endgame Tools](https://endgametools.com/zh-TW/wow-forever/professions/alchemy).
 
 The icons are the ones The Forever Era shows on the same recipe pages, downloaded from `wow.zamimg.com`. The logo is `trade_alchemy.jpg`, the icon on its [recipes page](https://theforeverera.com/en/recipes/).
