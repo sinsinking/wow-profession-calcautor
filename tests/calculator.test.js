@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { professions } from '../src/data/index.js';
 import {
+  combineMaterials,
   filterRecipes,
   formatShoppingList,
   groupRecipes,
@@ -13,6 +14,7 @@ import {
 
 const alchemy = professions.find((p) => p.id === 'alchemy');
 const flask = alchemy.recipes.find((r) => r.id === 'flask-of-supreme-power');
+const potion = alchemy.recipes.find((r) => r.id === 'major-mana-potion');
 const totals = (recipe, quantity) => scaleMaterials(recipe, quantity).map((m) => [m.name, m.total]);
 
 test('Flask of Supreme Power uses the given recipe', () => {
@@ -33,6 +35,54 @@ test('every material scales with quantity', () => {
   ]);
 });
 
+test('materials shared by several items are added together', () => {
+  const rows = combineMaterials([
+    { recipe: flask, quantity: 2 },
+    { recipe: potion, quantity: 3 },
+  ]);
+  assert.deepEqual(rows.map((m) => [m.name, m.total]), [
+    ['Black Lotus', 2],
+    ['Mountain Silversage', 12],
+    ['Dreamfoil', 46],
+    ['Crystal Vial', 5],
+    ['Icecap', 3],
+  ]);
+  assert.deepEqual(rows[2].parts.map((p) => [p.perCraft, p.quantity]), [[20, 2], [2, 3]]);
+  assert.deepEqual(combineMaterials([]), []);
+  assert.throws(() => combineMaterials([{ recipe: flask, quantity: null }]), RangeError);
+});
+
+test('the copied list holds the combined totals', () => {
+  assert.equal(
+    formatShoppingList([
+      { recipe: flask, quantity: 2 },
+      { recipe: potion, quantity: 3 },
+    ]),
+    [
+      'Flask of Supreme Power [2 crafts]',
+      'Major Mana Potion [3 crafts]',
+      '',
+      'Combined materials:',
+      '- 2 x Black Lotus',
+      '- 12 x Mountain Silversage',
+      '- 46 x Dreamfoil',
+      '- 5 x Crystal Vial',
+      '- 3 x Icecap',
+    ].join('\n'),
+  );
+});
+
+test('combined totals from example recipes stay marked', () => {
+  const entries = [
+    { recipe: flask, quantity: 1 },
+    { recipe: { ...potion, status: 'example' }, quantity: 1 },
+  ];
+  const rows = combineMaterials(entries);
+  assert.equal(rows.find((m) => m.name === 'Black Lotus').confirmed, true);
+  assert.equal(rows.find((m) => m.name === 'Dreamfoil').confirmed, false);
+  assert.match(formatShoppingList(entries), /- 22 x Dreamfoil \(example data\)/);
+});
+
 test('quantity must be a whole number in range', () => {
   assert.equal(parseQuantity('12'), 12);
   assert.equal(parseQuantity('9999'), 9999);
@@ -45,9 +95,9 @@ test('quantity must be a whole number in range', () => {
 test('recipes are example data unless confirmed', () => {
   assert.equal(isConfirmed({ status: 'example' }), false);
   assert.equal(isConfirmed({}), false);
-  assert.match(formatShoppingList({ ...flask, status: 'example' }, 2), /example data/);
+  assert.match(formatShoppingList([{ recipe: { ...flask, status: 'example' }, quantity: 2 }]), /example data/);
   assert.equal(
-    formatShoppingList(flask, 1),
+    formatShoppingList([{ recipe: flask, quantity: 1 }]),
     'Flask of Supreme Power [1 craft]\n- 1 x Black Lotus\n- 6 x Mountain Silversage\n- 20 x Dreamfoil\n- 1 x Crystal Vial',
   );
 });
@@ -69,6 +119,9 @@ test('recipe data is well formed', () => {
       if (recipe.yield !== undefined) assert.ok(Number.isInteger(recipe.yield) && recipe.yield > 0);
       if (recipe.color !== undefined) assert.match(recipe.color, /^#[0-9a-f]{6}$/i);
       if (recipe.source?.url) assert.ok(safeSourceUrl(recipe.source.url), `${recipe.id} source url`);
+      for (const tr of Object.values(recipe.i18n ?? {})) {
+        if (tr.sourceUrl) assert.ok(safeSourceUrl(tr.sourceUrl), `${recipe.id} translated source url`);
+      }
       assert.ok(recipe.materials.length > 0);
       for (const m of recipe.materials) {
         assert.ok(m.name && Number.isInteger(m.quantity) && m.quantity > 0, `${recipe.id}: ${m.name}`);

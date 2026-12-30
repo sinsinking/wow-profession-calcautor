@@ -1,16 +1,77 @@
 {
   "id": "alchemy",
   "name": "Alchemy",
-  "icons": { "Flasks": "flask", "Potions": "potion" },
+  "materialIcons": {
+    "Black Lotus": "inv_misc_herb_blacklotus.jpg",
+    "Mountain Silversage": "inv_misc_herb_mountainsilversage.jpg",
+    "Dreamfoil": "inv_misc_herb_dreamfoil.jpg",
+    "Crystal Vial": "inv_potion_86.jpg",
+    "Stonescale Oil": "inv_potion_68.jpg",
+    "Gromsblood": "inv_misc_herb_16.jpg",
+    "Icecap": "inv_misc_herb_icecap.jpg",
+    "Death Lotus": "inv_nulllotus_void.jpg",
+    "Demonsage": "inv_misc_herb_heartblossom.jpg",
+    "Golden Sansam": "inv_misc_herb_sansamroot.jpg",
+    "Imbued Vial": "inv_potion_87.jpg",
+    "Marefoil": "item_herbc.jpg",
+    "Heart of the Wild": "inv_misc_herb_08.jpg",
+    "Plaguebloom": "inv_misc_herb_plaguebloom.jpg",
+    "Blindweed": "inv_misc_herb_14.jpg",
+    "Sungrass": "inv_misc_herb_18.jpg",
+    "Elemental Fire": "spell_fire_fire.jpg",
+    "Elemental Earth": "inv_ore_iron_01.jpg"
+  },
+  "i18n": {
+    "zh-Hant": {
+      "name": "鍊金術",
+      "categories": {
+        "Flasks": "精煉藥劑",
+        "Potions": "藥水"
+      },
+      "requires": {
+        "Alchemy Lab": "鍊金實驗室"
+      },
+      "sources": {
+        "WoW Forever client data via The Forever Era": "《魔獸世界：永恆》用戶端資料（取自 The Forever Era）"
+      },
+      "materials": {
+        "Black Lotus": "黑蓮花",
+        "Mountain Silversage": "山鼠草",
+        "Dreamfoil": "夢葉草",
+        "Crystal Vial": "水晶瓶",
+        "Stonescale Oil": "石鱗魚油",
+        "Gromsblood": "格羅姆之血",
+        "Icecap": "冰蓋草",
+        "Death Lotus": "死亡蓮花",
+        "Demonsage": "魔鼠草",
+        "Golden Sansam": "黃金蔘",
+        "Imbued Vial": "灌魔之瓶",
+        "Marefoil": "惡夢葉草",
+        "Heart of the Wild": "野性之心",
+        "Plaguebloom": "瘟疫花",
+        "Blindweed": "盲目草",
+        "Sungrass": "太陽草",
+        "Elemental Fire": "元素火焰",
+        "Elemental Earth": "元素之土"
+      }
+    }
+  },
   "recipes": [
     {
       "id": "flask-of-supreme-power",
       "name": "Flask of Supreme Power",
+      "icon": "inv_potion_41.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "Up to +150 spell damage for 2 hours.",
-      "color": "#b58cff",
+      "i18n": {
+        "zh-Hant": {
+          "name": "超級能量精煉藥水",
+          "description": "法術傷害最多提高150點，持續2小時。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/alchemy/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -26,11 +87,18 @@
     {
       "id": "flask-of-the-titans",
       "name": "Flask of the Titans",
+      "icon": "inv_potion_62.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+1200 maximum health for 2 hours.",
-      "color": "#e8a04a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "泰坦精煉藥水",
+          "description": "生命力上限提高1200點，持續2小時。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-the-titans/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -46,11 +114,18 @@
     {
       "id": "flask-of-distilled-wisdom",
       "name": "Flask of Distilled Wisdom",
+      "icon": "inv_potion_97.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+2000 maximum mana for 2 hours.",
-      "color": "#5fb4f0",
+      "i18n": {
+        "zh-Hant": {
+          "name": "智慧精煉藥水",
+          "description": "法力上限提高2000點，持續2小時。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-distilled-wisdom/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -66,11 +141,18 @@
     {
       "id": "flask-of-chromatic-resistance",
       "name": "Flask of Chromatic Resistance",
+      "icon": "inv_potion_48.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+25 resistance to all schools of magic for 2 hours.",
-      "color": "#e07fb8",
+      "i18n": {
+        "zh-Hant": {
+          "name": "多重抗性精煉藥劑",
+          "description": "所有魔法抗性提高25點，持續2小時。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-chromatic-resistance/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -86,11 +168,18 @@
     {
       "id": "flask-of-natural-accuracy",
       "name": "Flask of Natural Accuracy",
+      "icon": "inv_potionc_5.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+30 Stamina, plus +2% hit chance in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
-      "color": "#8fd16a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "自然精度精煉藥劑",
+          "description": "耐力提高30點；在海加爾山、海加爾山之巔和地深獸穴時，命中機率提高2%。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-accuracy/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -106,11 +195,18 @@
     {
       "id": "flask-of-natural-aggression",
       "name": "Flask of Natural Aggression",
+      "icon": "inv_potionc_1.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+30 Stamina, plus +2% critical strike chance in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
-      "color": "#e5675a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "自然侵略精煉藥劑",
+          "description": "耐力提高30點；在海加爾山、海加爾山之巔和地深獸穴時，致命一擊機率提高2%。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-aggression/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -126,11 +222,18 @@
     {
       "id": "flask-of-natural-precision",
       "name": "Flask of Natural Precision",
+      "icon": "inv_potionc_3.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+30 Stamina, plus 2% reduced chance to be dodged or parried in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
-      "color": "#d9c65a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "自然精準精煉藥劑",
+          "description": "耐力提高30點；在海加爾山、海加爾山之巔和地深獸穴時，被閃躲或招架的機率降低2%。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-precision/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -146,11 +249,18 @@
     {
       "id": "flask-of-natural-swiftness",
       "name": "Flask of Natural Swiftness",
+      "icon": "inv_potionc_4.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
       "description": "+30 Stamina, plus +2% haste in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
-      "color": "#4fd1c0",
+      "i18n": {
+        "zh-Hant": {
+          "name": "自然迅捷精煉藥劑",
+          "description": "耐力提高30點；在海加爾山、海加爾山之巔和地深獸穴時，加速提高2%。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-swiftness/"
+        }
+      },
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -166,11 +276,18 @@
     {
       "id": "major-mana-potion",
       "name": "Major Mana Potion",
+      "icon": "inv_potion_76.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 295,
       "description": "Restores 1350–2250 mana.",
-      "color": "#4f8df0",
+      "i18n": {
+        "zh-Hant": {
+          "name": "極效法力藥水",
+          "description": "恢復1350–2250點法力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-mana-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-mana-potion/"
@@ -184,11 +301,18 @@
     {
       "id": "major-rejuvenation-potion",
       "name": "Major Rejuvenation Potion",
+      "icon": "inv_potion_47.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 300,
       "description": "Restores 1440–1760 mana and health.",
-      "color": "#c56ad8",
+      "i18n": {
+        "zh-Hant": {
+          "name": "極效活力藥水",
+          "description": "恢復1440–1760點法力和生命力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-rejuvenation-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-rejuvenation-potion/"
@@ -203,11 +327,18 @@
     {
       "id": "major-frenzy-potion",
       "name": "Major Frenzy Potion",
+      "icon": "inv_potione_6.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
       "description": "+80 Attack Power for 30 sec.",
-      "color": "#e5675a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "極效狂亂藥水",
+          "description": "攻擊強度提高80點，持續30秒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-frenzy-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-frenzy-potion/"
@@ -221,11 +352,18 @@
     {
       "id": "major-spellblasting-potion",
       "name": "Major Spellblasting Potion",
+      "icon": "inv_potione_4.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 285,
       "description": "+47 Spell Damage for 30 sec.",
-      "color": "#9a8cff",
+      "i18n": {
+        "zh-Hant": {
+          "name": "極效法爆藥水",
+          "description": "法術傷害提高47點，持續30秒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-spellblasting-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-spellblasting-potion/"
@@ -239,11 +377,18 @@
     {
       "id": "major-menders-potion",
       "name": "Major Mender's Potion",
+      "icon": "inv_potione_2.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 280,
       "description": "+88 Spell Healing for 30 sec.",
-      "color": "#7fd89a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "極效治癒者藥水",
+          "description": "法術治療效果提高88點，持續30秒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-menders-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-menders-potion/"
@@ -257,11 +402,18 @@
     {
       "id": "greater-fire-protection-potion",
       "name": "Greater Fire Protection Potion",
+      "icon": "inv_potion_24.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
       "description": "Absorbs 1950–3250 fire damage for 2 min.",
-      "color": "#f08a3c",
+      "i18n": {
+        "zh-Hant": {
+          "name": "強效火焰防護藥水",
+          "description": "吸收1950–3250點火焰傷害，持續2分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/greater-fire-protection-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/greater-fire-protection-potion/"
@@ -275,11 +427,18 @@
     {
       "id": "greater-nature-protection-potion",
       "name": "Greater Nature Protection Potion",
+      "icon": "inv_potion_22.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
       "description": "Absorbs 1950–3250 nature damage for 2 min.",
-      "color": "#a3c94a",
+      "i18n": {
+        "zh-Hant": {
+          "name": "強效自然防護藥水",
+          "description": "吸收1950–3250點自然傷害，持續2分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/greater-nature-protection-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/greater-nature-protection-potion/"
@@ -293,11 +452,18 @@
     {
       "id": "living-action-potion",
       "name": "Living Action Potion",
+      "icon": "inv_potion_07.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 285,
       "description": "Immunity to stun and movement impairing effects for 5 sec.",
-      "color": "#e6d9a8",
+      "i18n": {
+        "zh-Hant": {
+          "name": "活力行動藥水",
+          "description": "對昏迷和移動限制效果免疫，持續5秒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/living-action-potion/"
+        }
+      },
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/living-action-potion/"

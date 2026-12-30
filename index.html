@@ -1,110 +1,101 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Calculate the materials needed to craft items in WoW Forever." />
+    <meta name="description" content="計算在《魔獸世界：永恆》中製造物品所需的材料。" />
     <meta name="theme-color" content="#12110f" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>WoW Forever Profession Calculator</title>
+    <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
+    <link rel="apple-touch-icon" href="/favicon.jpg" />
+    <title>《魔獸世界：永恆》專業技能計算器</title>
   </head>
   <body>
     <header class="site-header">
       <div class="shell header-inner">
-        <img class="logo" src="/favicon.svg" alt="" width="40" height="40" />
-        <div>
-          <p class="eyebrow">WoW Forever</p>
-          <h1>Profession Calculator</h1>
+        <img class="logo" src="/favicon.jpg" alt="" width="44" height="44" />
+        <div class="brand">
+          <p class="eyebrow" data-i18n="eyebrow">魔獸世界：永恆</p>
+          <h1 data-i18n="heading">專業技能計算器</h1>
+        </div>
+        <div id="language" class="language" role="group" aria-label="語言" data-i18n-label="language">
+          <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-pressed="true" aria-label="繁體中文"><span class="long">繁體中文</span><span class="short">中文</span></button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English"><span class="long">English</span><span class="short">EN</span></button>
         </div>
       </div>
     </header>
 
     <main class="shell layout">
-      <section class="panel picker" aria-label="Choose a recipe">
+      <section class="panel picker" aria-label="選擇物品" data-i18n-label="picker">
         <div class="field">
-          <label for="profession">Profession</label>
+          <label for="profession" data-i18n="profession">專業技能</label>
           <select id="profession"></select>
         </div>
 
-        <div class="field item-select-field">
-          <label for="item-select">Item</label>
-          <select id="item-select"></select>
-        </div>
-
         <div class="field item-list-field" role="group" aria-labelledby="item-label">
-          <span class="label" id="item-label">Item</span>
-          <input
-            id="search"
-            type="search"
-            placeholder="Search items or materials"
-            aria-label="Search items or materials"
-            autocomplete="off"
-          />
-          <div id="item-list" class="item-list"></div>
+          <span class="label" id="item-label"
+            ><span data-i18n="items">物品</span> <span class="hint" data-i18n="itemsHint">（可選擇多項）</span></span
+          >
+          <button type="button" id="picker-toggle" class="secondary picker-toggle" aria-controls="picker-body" aria-expanded="false"></button>
+          <div id="picker-body" class="picker-body">
+            <input
+              id="search"
+              type="search"
+              placeholder="搜尋物品或材料"
+              aria-label="搜尋物品或材料"
+              data-i18n-label="search"
+              autocomplete="off"
+            />
+            <div id="item-list" class="item-list"></div>
+          </div>
         </div>
       </section>
 
-      <section class="panel result" aria-labelledby="recipe-name">
-        <div class="recipe-head">
-          <span id="recipe-icon" class="icon icon-lg" aria-hidden="true"></span>
-          <div class="recipe-title">
-            <h2 id="recipe-name"></h2>
-            <p id="recipe-meta" class="meta"></p>
-          </div>
-          <span id="status" class="badge"></span>
-        </div>
-        <p id="recipe-desc" class="desc"></p>
-        <p id="example-warning" class="warning" hidden>
-          <strong>Example data.</strong> These materials and amounts are placeholders and have not been
-          confirmed for WoW Forever.
-        </p>
+      <div class="results">
+        <section id="empty-state" class="panel empty-state" hidden>
+          <h2 data-i18n="emptyTitle">尚未選擇物品</h2>
+          <p data-i18n="emptyBody">選擇一項或多項物品，即可查看所需材料。</p>
+        </section>
 
-        <div class="field quantity-field">
-          <label for="quantity">Quantity <span class="hint">(number of crafts)</span></label>
-          <div class="quantity-row">
-            <div class="stepper">
-              <button type="button" id="decrease" aria-label="Decrease quantity">−</button>
-              <input id="quantity" type="text" inputmode="numeric" autocomplete="off" value="1" aria-describedby="quantity-error" />
-              <button type="button" id="increase" aria-label="Increase quantity">+</button>
+        <section id="selection" class="panel" aria-labelledby="selection-title">
+          <div class="section-head">
+            <div>
+              <h2 id="selection-title" data-i18n="selected">已選物品</h2>
+              <p class="hint" data-i18n="quantityHint">數量為製造次數。</p>
             </div>
-            <div class="presets" role="group" aria-label="Quick quantities">
-              <button type="button" data-qty="1">1</button>
-              <button type="button" data-qty="5">5</button>
-              <button type="button" data-qty="10">10</button>
-              <button type="button" data-qty="20">20</button>
-            </div>
+            <button type="button" id="clear-all" class="link-button" data-i18n="clearAll">全部清除</button>
           </div>
-          <p id="quantity-error" class="error" role="alert" hidden></p>
-        </div>
+          <ul id="selected-list" class="selected-list"></ul>
+        </section>
 
-        <div id="materials-section">
+        <section id="materials-section" class="panel" aria-labelledby="materials-title">
           <div class="materials-head">
-            <h3>Materials needed</h3>
+            <h2 id="materials-title">所需材料</h2>
             <p id="summary" class="summary" aria-live="polite"></p>
           </div>
-          <table class="materials">
-            <thead>
-              <tr>
-                <th scope="col">Material</th>
-                <th scope="col" class="num calc-col">Each × qty</th>
-                <th scope="col" class="num">Total</th>
-              </tr>
-            </thead>
-            <tbody id="materials"></tbody>
-          </table>
-          <div class="actions">
-            <button type="button" id="copy" class="secondary">Copy list</button>
-            <span id="copy-status" class="hint" role="status"></span>
+          <p id="fix-quantities" class="error" data-i18n="fixQuantities" hidden></p>
+          <div id="materials-body">
+            <p id="totals-warning" class="warning" hidden></p>
+            <table class="materials">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="material">材料</th>
+                  <th scope="col" class="num calc-col" id="calc-head">每次 × 數量</th>
+                  <th scope="col" class="num" data-i18n="total">總數</th>
+                </tr>
+              </thead>
+              <tbody id="materials"></tbody>
+            </table>
+            <div class="actions">
+              <button type="button" id="copy" class="secondary" data-i18n="copy">複製清單</button>
+              <span id="copy-status" class="hint" role="status"></span>
+            </div>
           </div>
-        </div>
-
-        <p id="source" class="source"></p>
-      </section>
+          <div id="sources" class="sources"></div>
+        </section>
+      </div>
     </main>
 
-    <footer class="shell footer">
-      Fan-made calculator. Not affiliated with Blizzard Entertainment.
-    </footer>
+    <footer class="shell footer" data-i18n="footer">玩家自製計算器，與 Blizzard Entertainment 無關。</footer>
 
     <script type="module" src="/src/main.js"></script>
   </body>
