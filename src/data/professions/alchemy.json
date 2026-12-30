@@ -1,7 +1,26 @@
 {
   "id": "alchemy",
   "name": "Alchemy",
-  "icons": { "Flasks": "flask", "Potions": "potion" },
+  "materialIcons": {
+    "Black Lotus": "inv_misc_herb_blacklotus.jpg",
+    "Mountain Silversage": "inv_misc_herb_mountainsilversage.jpg",
+    "Dreamfoil": "inv_misc_herb_dreamfoil.jpg",
+    "Crystal Vial": "inv_potion_86.jpg",
+    "Stonescale Oil": "inv_potion_68.jpg",
+    "Gromsblood": "inv_misc_herb_16.jpg",
+    "Icecap": "inv_misc_herb_icecap.jpg",
+    "Death Lotus": "inv_nulllotus_void.jpg",
+    "Demonsage": "inv_misc_herb_heartblossom.jpg",
+    "Golden Sansam": "inv_misc_herb_sansamroot.jpg",
+    "Imbued Vial": "inv_potion_87.jpg",
+    "Marefoil": "item_herbc.jpg",
+    "Heart of the Wild": "inv_misc_herb_08.jpg",
+    "Plaguebloom": "inv_misc_herb_plaguebloom.jpg",
+    "Blindweed": "inv_misc_herb_14.jpg",
+    "Sungrass": "inv_misc_herb_18.jpg",
+    "Elemental Fire": "spell_fire_fire.jpg",
+    "Elemental Earth": "inv_ore_iron_01.jpg"
+  },
   "i18n": {
     "zh-Hant": {
       "name": "鍊金術",
@@ -41,6 +60,7 @@
     {
       "id": "flask-of-supreme-power",
       "name": "Flask of Supreme Power",
+      "icon": "inv_potion_41.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -52,7 +72,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/alchemy/"
         }
       },
-      "color": "#b58cff",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -68,6 +87,7 @@
     {
       "id": "flask-of-the-titans",
       "name": "Flask of the Titans",
+      "icon": "inv_potion_62.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -79,7 +99,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-the-titans/"
         }
       },
-      "color": "#e8a04a",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -95,6 +114,7 @@
     {
       "id": "flask-of-distilled-wisdom",
       "name": "Flask of Distilled Wisdom",
+      "icon": "inv_potion_97.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -106,7 +126,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-distilled-wisdom/"
         }
       },
-      "color": "#5fb4f0",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -122,6 +141,7 @@
     {
       "id": "flask-of-chromatic-resistance",
       "name": "Flask of Chromatic Resistance",
+      "icon": "inv_potion_48.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -133,7 +153,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-chromatic-resistance/"
         }
       },
-      "color": "#e07fb8",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -149,6 +168,7 @@
     {
       "id": "flask-of-natural-accuracy",
       "name": "Flask of Natural Accuracy",
+      "icon": "inv_potionc_5.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -160,7 +180,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-accuracy/"
         }
       },
-      "color": "#8fd16a",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -176,6 +195,7 @@
     {
       "id": "flask-of-natural-aggression",
       "name": "Flask of Natural Aggression",
+      "icon": "inv_potionc_1.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -187,7 +207,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-aggression/"
         }
       },
-      "color": "#e5675a",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -203,6 +222,7 @@
     {
       "id": "flask-of-natural-precision",
       "name": "Flask of Natural Precision",
+      "icon": "inv_potionc_3.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -214,7 +234,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-precision/"
         }
       },
-      "color": "#d9c65a",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -230,6 +249,7 @@
     {
       "id": "flask-of-natural-swiftness",
       "name": "Flask of Natural Swiftness",
+      "icon": "inv_potionc_4.jpg",
       "category": "Flasks",
       "status": "confirmed",
       "skill": 300,
@@ -241,7 +261,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-natural-swiftness/"
         }
       },
-      "color": "#4fd1c0",
       "requires": "Alchemy Lab",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
@@ -257,6 +276,7 @@
     {
       "id": "major-mana-potion",
       "name": "Major Mana Potion",
+      "icon": "inv_potion_76.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 295,
@@ -268,7 +288,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-mana-potion/"
         }
       },
-      "color": "#4f8df0",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-mana-potion/"
@@ -282,6 +301,7 @@
     {
       "id": "major-rejuvenation-potion",
       "name": "Major Rejuvenation Potion",
+      "icon": "inv_potion_47.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 300,
@@ -293,7 +313,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-rejuvenation-potion/"
         }
       },
-      "color": "#c56ad8",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-rejuvenation-potion/"
@@ -308,6 +327,7 @@
     {
       "id": "major-frenzy-potion",
       "name": "Major Frenzy Potion",
+      "icon": "inv_potione_6.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
@@ -319,7 +339,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-frenzy-potion/"
         }
       },
-      "color": "#e5675a",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-frenzy-potion/"
@@ -333,6 +352,7 @@
     {
       "id": "major-spellblasting-potion",
       "name": "Major Spellblasting Potion",
+      "icon": "inv_potione_4.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 285,
@@ -344,7 +364,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-spellblasting-potion/"
         }
       },
-      "color": "#9a8cff",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-spellblasting-potion/"
@@ -358,6 +377,7 @@
     {
       "id": "major-menders-potion",
       "name": "Major Mender's Potion",
+      "icon": "inv_potione_2.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 280,
@@ -369,7 +389,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/major-menders-potion/"
         }
       },
-      "color": "#7fd89a",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/major-menders-potion/"
@@ -383,6 +402,7 @@
     {
       "id": "greater-fire-protection-potion",
       "name": "Greater Fire Protection Potion",
+      "icon": "inv_potion_24.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
@@ -394,7 +414,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/greater-fire-protection-potion/"
         }
       },
-      "color": "#f08a3c",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/greater-fire-protection-potion/"
@@ -408,6 +427,7 @@
     {
       "id": "greater-nature-protection-potion",
       "name": "Greater Nature Protection Potion",
+      "icon": "inv_potion_22.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 290,
@@ -419,7 +439,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/greater-nature-protection-potion/"
         }
       },
-      "color": "#a3c94a",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/greater-nature-protection-potion/"
@@ -433,6 +452,7 @@
     {
       "id": "living-action-potion",
       "name": "Living Action Potion",
+      "icon": "inv_potion_07.jpg",
       "category": "Potions",
       "status": "confirmed",
       "skill": 285,
@@ -444,7 +464,6 @@
           "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/living-action-potion/"
         }
       },
-      "color": "#e6d9a8",
       "source": {
         "label": "WoW Forever client data via The Forever Era",
         "url": "https://theforeverera.com/en/recipes/alchemy/living-action-potion/"

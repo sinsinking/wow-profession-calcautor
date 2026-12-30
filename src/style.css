@@ -33,7 +33,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.2; }
 
 .site-header { padding: 28px 0 22px; }
 .header-inner { display: flex; align-items: center; gap: 14px; }
-.logo { flex: none; border-radius: 10px; outline: 1px solid var(--line); }
+.logo { flex: none; border-radius: 9px; outline: 1px solid rgba(227, 184, 102, 0.55); }
 .brand { flex: 1 1 auto; min-width: 0; }
 .eyebrow { color: var(--gold); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
 h1 { font-size: 30px; }
@@ -121,6 +121,12 @@ input::placeholder { color: #958b7b; }
 .icon svg { width: 20px; height: 20px; }
 .icon-lg { width: 44px; height: 44px; border-radius: 10px; }
 .icon-lg svg { width: 26px; height: 26px; }
+.icon-sm { width: 30px; height: 30px; border-radius: 7px; }
+.icon-sm svg { width: 18px; height: 18px; }
+.icon.has-image { overflow: hidden; border-radius: 6px; border-color: #5a4d3a; background: var(--bg); }
+.icon-lg.has-image { border-radius: 8px; }
+.icon img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.material { display: flex; align-items: center; gap: 12px; }
 
 h2 { font-size: 23px; }
 h3 { font-size: 19px; }
@@ -168,7 +174,7 @@ h3 { font-size: 19px; }
 .summary { color: var(--muted); font-size: 14px; }
 
 .materials { width: 100%; border-collapse: collapse; }
-.materials th, .materials td { padding: 11px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.materials th, .materials td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .materials thead th { padding-block: 8px; background: var(--raised); color: var(--muted); font-size: 13px; font-weight: 600; }
 .materials thead th:first-child { border-radius: 8px 0 0 8px; }
 .materials thead th:last-child { border-radius: 0 8px 8px 0; }
@@ -211,7 +217,8 @@ a { color: var(--gold); }
   h3 { font-size: 17px; }
   .recipe { padding: 12px; }
   .recipe-head { gap: 10px; }
-  .icon-lg { width: 36px; height: 36px; }
+  .icon-lg { width: 38px; height: 38px; }
+  .material { gap: 10px; }
   .icon-lg svg { width: 22px; height: 22px; }
   .quantity-row { gap: 8px; }
   .stepper { flex: 1 1 100%; }

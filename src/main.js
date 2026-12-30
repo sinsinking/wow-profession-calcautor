@@ -7,8 +7,10 @@ import {
   filterRecipes,
   formatShoppingList,
   groupRecipes,
+  iconUrl,
   isConfirmed,
   itemsPerCraft,
+  materialIcon,
   parseQuantity,
   safeSourceUrl,
 } from './calculator.js';
@@ -74,12 +76,10 @@ function button(className, text, label, onClick) {
   return node;
 }
 
-function makeIcon(profession, recipe, className = 'icon') {
-  const node = aria(el('span', { className }), { 'aria-hidden': 'true' });
-  const shape = ICONS[profession.icons?.[recipe.category]] ?? ICONS.gem;
+function drawnIcon(shapeName) {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = aria(document.createElementNS(ns, 'svg'), { viewBox: '0 0 24 24' });
-  for (const [d, filled] of shape) {
+  for (const [d, filled] of ICONS[shapeName] ?? ICONS.gem) {
     svg.append(
       aria(document.createElementNS(ns, 'path'), {
         d,
@@ -91,10 +91,30 @@ function makeIcon(profession, recipe, className = 'icon') {
       }),
     );
   }
-  node.style.setProperty('--tint', recipe.color ?? '#e3b866');
-  node.append(svg);
+  return svg;
+}
+
+/** Shows a game icon, or a drawn one when there is no image or it fails to load. */
+function makeIcon(file, className, shapeName, tint) {
+  const node = aria(el('span', { className }), { 'aria-hidden': 'true' });
+  if (tint) node.style.setProperty('--tint', tint);
+  const src = iconUrl(file, import.meta.env.BASE_URL);
+  if (!src) {
+    node.append(drawnIcon(shapeName));
+    return node;
+  }
+  const img = el('img', { src, alt: '', width: 56, height: 56 });
+  img.addEventListener('error', () => {
+    node.classList.remove('has-image');
+    node.replaceChildren(drawnIcon(shapeName));
+  });
+  node.classList.add('has-image');
+  node.append(img);
   return node;
 }
+
+const recipeIcon = (profession, recipe, className = 'icon') =>
+  makeIcon(recipe.icon, className, profession.icons?.[recipe.category], recipe.color);
 
 const exampleBadge = (text) => el('span', { className: 'badge badge-example', textContent: text });
 
@@ -166,7 +186,7 @@ function renderItemList() {
             const item = button('item', '', null, () => toggleRecipe(recipe));
             item.append(
               aria(el('span', { className: 'check' }), { 'aria-hidden': 'true' }),
-              makeIcon(state.profession, recipe),
+              recipeIcon(state.profession, recipe),
               el('span', { className: 'item-name', textContent: l.recipe(recipe) }),
             );
             if (!isConfirmed(recipe)) item.append(exampleBadge(t.exampleShort));
@@ -272,7 +292,7 @@ function buildCard(entry, index) {
   sync();
 
   const card = el('li', { className: 'recipe' }, [
-    el('div', { className: 'recipe-head' }, [makeIcon(profession, recipe, 'icon icon-lg'), body, remove]),
+    el('div', { className: 'recipe-head' }, [recipeIcon(profession, recipe, 'icon icon-lg'), body, remove]),
   ]);
   card.dataset.id = recipe.id;
   if (!confirmed) card.append(warning(t.exampleWarning));
@@ -372,12 +392,14 @@ function renderMaterials() {
 
   $('materials').replaceChildren(
     ...combineMaterials(entries).map((row) => {
-      const name = el('th', { scope: 'row' }, [el('span', { className: 'material-name', textContent: l.combinedMaterial(row) })]);
+      const name = el('span', {}, [el('span', { className: 'material-name', textContent: l.combinedMaterial(row) })]);
       if (!row.confirmed) name.append(' ', exampleBadge(t.exampleShort));
       // Shown under the name on narrow screens, where the breakdown column is hidden.
       if (combined) name.append(el('span', { className: 'calc-inline' }, breakdown(row)));
       return el('tr', {}, [
-        name,
+        el('th', { scope: 'row' }, [
+          el('span', { className: 'material' }, [makeIcon(materialIcon(row), 'icon icon-sm'), name]),
+        ]),
         el('td', { className: 'num calc-col' }, breakdown(row)),
         el('td', { className: 'num total', textContent: fmt(row.total) }),
       ]);

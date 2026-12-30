@@ -93,3 +93,18 @@ export function formatShoppingList(entries, language = 'en') {
   });
   return (entries.length > 1 ? [...headers, '', l.t.copyCombined, ...lines] : [...headers, ...lines]).join('\n');
 }
+
+/** URL of an icon stored in public/icons/, or null when the name is missing or unsafe. */
+export function iconUrl(file, base = '/') {
+  if (typeof file !== 'string' || !/^[a-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(file)) return null;
+  return `${base.endsWith('/') ? base : `${base}/`}icons/${file}`;
+}
+
+/** Icon file of a combined material, from the first contributing profession that has one. */
+export function materialIcon(row) {
+  for (const { profession } of row.parts) {
+    const icons = profession?.materialIcons;
+    if (icons && Object.hasOwn(icons, row.name) && iconUrl(icons[row.name])) return icons[row.name];
+  }
+  return null;
+}
