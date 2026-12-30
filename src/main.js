@@ -12,6 +12,7 @@ import {
   itemsPerCraft,
   materialIcon,
   parseQuantity,
+  routeSteps,
   safeSourceUrl,
 } from './calculator.js';
 import { createLocalizer, loadLanguage, saveLanguage } from './i18n.js';
@@ -51,6 +52,7 @@ const state = {
   entries: [createEntry(professions[0], professions[0].recipes[0])],
   query: '',
   pickerOpen: false,
+  routeOpen: false,
 };
 
 let l;
@@ -169,31 +171,45 @@ function searchTerms(recipe) {
   return [l.recipe(recipe), l.category(p, recipe.category), ...recipe.materials.map((m) => l.material(p, m.name))];
 }
 
+const stepText = (step) => t.routeStep(step.from, step.to, fmt(step.crafts));
+
+function buildItem(recipe, detail) {
+  const item = button('item', '', null, () => toggleRecipe(recipe));
+  const name = el('span', { className: 'item-name', textContent: l.recipe(recipe) });
+  if (detail) name.append(el('span', { className: 'item-detail', textContent: detail }));
+  item.append(aria(el('span', { className: 'check' }), { 'aria-hidden': 'true' }), recipeIcon(state.profession, recipe), name);
+  if (!isConfirmed(recipe)) item.append(exampleBadge(t.exampleShort));
+  item.dataset.id = recipe.id;
+  return el('li', {}, [item]);
+}
+
+/** Collapsible group listing a profession's leveling route in order. */
+function buildRoute(steps, searching) {
+  const group = el('details', { className: 'group route', open: searching || state.routeOpen }, [
+    el('summary', { className: 'group-title', textContent: l.category(state.profession, state.profession.levelingRoute.name) }),
+    el('ul', {}, steps.map((step) => buildItem(step.recipe, stepText(step)))),
+  ]);
+  if (!searching) group.addEventListener('toggle', () => (state.routeOpen = group.open));
+  return group;
+}
+
 function renderItemList() {
+  const needle = state.query.trim().toLowerCase();
+  const route = state.profession.levelingRoute;
+  // A search for the route's name shows the route; other searches list each recipe once.
+  const routeMatch = Boolean(needle && route && [route.name, l.category(state.profession, route.name)].some((n) => n.toLowerCase().includes(needle)));
+  const steps = !needle || routeMatch ? routeSteps(state.profession) : [];
   const groups = groupRecipes(filterRecipes(state.profession.recipes, state.query, searchTerms));
-  if (groups.length === 0) {
+  if (groups.length === 0 && steps.length === 0) {
     $('item-list').replaceChildren(el('p', { className: 'empty', textContent: t.noMatch(state.query.trim()) }));
     return;
   }
   $('item-list').replaceChildren(
+    ...(steps.length ? [buildRoute(steps, routeMatch)] : []),
     ...groups.map((group) =>
       el('div', { className: 'group' }, [
         el('p', { className: 'group-title', textContent: groupLabel(group) }),
-        el(
-          'ul',
-          {},
-          group.recipes.map((recipe) => {
-            const item = button('item', '', null, () => toggleRecipe(recipe));
-            item.append(
-              aria(el('span', { className: 'check' }), { 'aria-hidden': 'true' }),
-              recipeIcon(state.profession, recipe),
-              el('span', { className: 'item-name', textContent: l.recipe(recipe) }),
-            );
-            if (!isConfirmed(recipe)) item.append(exampleBadge(t.exampleShort));
-            item.dataset.id = recipe.id;
-            return el('li', {}, [item]);
-          }),
-        ),
+        el('ul', {}, group.recipes.map((recipe) => buildItem(recipe))),
       ]),
     ),
   );
@@ -239,6 +255,8 @@ function buildCard(entry, index) {
   ]);
   const description = l.description(recipe);
   if (description) body.append(el('p', { className: 'desc', textContent: description }));
+  const steps = routeSteps(profession, recipe);
+  if (steps.length) body.append(el('p', { className: 'route-note', textContent: t.routeOnCard(steps.map((s) => [s.from, s.to, fmt(s.crafts)])) }));
 
   const errorId = `quantity-error-${index}`;
   const error = aria(el('p', { id: errorId, className: 'error', hidden: true }), { role: 'alert' });
@@ -458,6 +476,8 @@ for (const node of document.querySelectorAll('[data-lang]')) {
 $('profession').addEventListener('change', (e) => {
   state.profession = professions.find((p) => p.id === e.target.value) ?? state.profession;
   state.query = '';
+  state.routeOpen = false;
+  $('item-list').scrollTop = 0;
   $('search').value = '';
   renderItemList();
 });

@@ -41,6 +41,8 @@ Recipes live in `src/data/professions/`, one JSON file per profession.
 
 Set `status` to `"confirmed"` only for verified WoW Forever recipes. Use `"example"` otherwise; the app labels those recipes as example data.
 
+A profession can also have a `"levelingRoute"` with a `name` and `steps` such as `{ "recipe": "enchant-bracer-strength", "from": 200, "to": 220, "crafts": 27 }`. The item list shows it as a collapsible group, and each of those recipes shows its skill range and estimated number of crafts.
+
 ## Icons
 
 Put icon images in `public/icons/` and refer to them by file name, so the site never loads images from elsewhere.
@@ -57,7 +59,7 @@ The logo and favicon are `public/favicon.jpg`.
 Keep `name` and the other base fields in English. Add Traditional Chinese under an optional `"i18n": { "zh-Hant": { ... } }` object:
 
 - On a recipe: `name`, `description` and `sourceUrl`.
-- On a profession: `name`, plus maps from the English text for `categories`, `requires`, `sources` (keyed by `source.label`) and `materials`.
+- On a profession: `name`, plus maps from the English text for `categories` (including the `levelingRoute` name), `requires`, `sources` (keyed by `source.label`) and `materials`.
 
 Anything without a translation is shown in English. Only add item and material names confirmed from a reliable source. Interface text lives in `src/i18n.js`.
 
@@ -73,6 +75,18 @@ Elixir of the Mongoose and Flask of Petrification were also checked against Endg
 The Traditional Chinese names come from [The Forever Era's zh-tw pages](https://theforeverera.com/zh-tw/recipes/alchemy/), which use the client's official names, and match [Endgame Tools](https://endgametools.com/zh-TW/wow-forever/professions/alchemy).
 
 The icons are the ones The Forever Era shows on the same recipe pages, downloaded from `wow.zamimg.com`. The logo is `trade_alchemy.jpg`, the icon on its [recipes page](https://theforeverera.com/en/recipes/).
+
+### Enchanting
+
+`enchanting.json` holds 108 recipes: every enchant learned at 290 or above (except one noted below), the highest-tier enchants learned a little earlier, all five necklace enchants, the 23 recipes of [The Forever Era's 1–300 leveling route](https://theforeverera.com/en/guides/professions/enchanting/#route), two alternatives from [ForeverDB's route](https://foreverdb.net/profession/enchanting/leveling), all wizard and mana oils, all five runed rods, three reagents and five wands. WoW Forever has no ring enchants.
+
+They were checked on 30 December 2026 against [The Forever Era](https://theforeverera.com/en/recipes/enchanting/), [ForeverDB](https://foreverdb.net/profession/enchanting), [Endgame Tools](https://endgametools.com/en/wow-forever/professions/enchanting) and the client's `SpellReagents` table. All agreed on every material and amount. 34 of these recipes use different materials or amounts than in Classic.
+
+- Traditional Chinese names and categories match between The Forever Era, Endgame Tools and the zhTW client. The client has no Chinese name for Enchant 2H Weapon - Mighty Healing Power and Mighty Spell Power, so those two keep their English names. Enchant 2H Weapon - Strength is left out: it has no Chinese name and no known source.
+- Icons match between The Forever Era, Endgame Tools and the client. Nearly every enchant shares `spell_holy_greaterheal.jpg` in game.
+- Required rods come from ForeverDB, Endgame Tools and the client's `SpellTotems` table. Effect text comes from Endgame Tools and matches ForeverDB.
+- `skill` is set only where two sources agree. The client omits it for trainer recipes, so 12 recipes have none.
+- The leveling route's ranges and craft estimates are The Forever Era's.
 
 ## Deployment
 

@@ -81,7 +81,7 @@ test('the copied list follows the language', () => {
 test('translations only refer to text used by the recipes', () => {
   for (const profession of professions) {
     const used = {
-      categories: new Set(profession.recipes.map((r) => r.category)),
+      categories: new Set([...profession.recipes.map((r) => r.category), profession.levelingRoute?.name]),
       requires: new Set(profession.recipes.map((r) => r.requires)),
       sources: new Set(profession.recipes.map((r) => r.source?.label)),
       materials: new Set(profession.recipes.flatMap((r) => r.materials.map((m) => m.name))),
