@@ -1,0 +1,3980 @@
+{
+  "id": "enchanting",
+  "name": "Enchanting",
+  "materialIcons": {
+    "Large Brilliant Shard": "inv_enchant_shardbrilliantlarge.jpg",
+    "Righteous Orb": "inv_misc_gem_pearl_03.jpg",
+    "Greater Eternal Essence": "inv_enchant_essenceeternallarge.jpg",
+    "Living Essence": "spell_nature_abolishmagic.jpg",
+    "Essence of Water": "spell_nature_acid_01.jpg",
+    "Essence of Undeath": "spell_shadow_shadetruesight.jpg",
+    "Illusion Dust": "inv_enchant_dustillusion.jpg",
+    "Essence of Fire": "spell_fire_volcano.jpg",
+    "Essence of Air": "spell_nature_earthbind.jpg",
+    "Golden Pearl": "inv_misc_gem_pearl_04.jpg",
+    "Essence of Earth": "spell_nature_strengthofearthtotem02.jpg",
+    "Small Brilliant Shard": "inv_enchant_shardbrilliantsmall.jpg",
+    "Icecap": "inv_misc_herb_icecap.jpg",
+    "Small Radiant Shard": "inv_enchant_shardradientsmall.jpg",
+    "Fel Crystal": "inv_misc_uncutgemnormal1.jpg",
+    "Azerothium Bar": "inv_ingot_livingsteel.jpg",
+    "Stranglevine": "inv_herbalism_70_nightmaredreamleaf.jpg",
+    "Nexus Crystal": "inv_enchant_shardnexuslarge.jpg",
+    "Torbernite": "inv_jewelcrafting_gem_34.jpg",
+    "Blood of Heroes": "inv_potion_33.jpg",
+    "Purple Lotus": "inv_misc_herb_17.jpg",
+    "Large Radiant Shard": "inv_enchant_shardradientlarge.jpg",
+    "Dream Dust": "inv_enchant_dustdream.jpg",
+    "Greater Nether Essence": "inv_enchant_essencenetherlarge.jpg",
+    "Lesser Mystic Essence": "inv_enchant_essencemysticalsmall.jpg",
+    "Greater Astral Essence": "inv_enchant_essenceastrallarge.jpg",
+    "Strange Dust": "inv_enchant_duststrange.jpg",
+    "Lesser Magic Essence": "inv_enchant_essencemagicsmall.jpg",
+    "Guardian Stone": "inv_stone_02.jpg",
+    "Black Lotus": "inv_misc_herb_blacklotus.jpg",
+    "Black Diamond": "inv_misc_gem_01.jpg",
+    "Lesser Eternal Essence": "inv_enchant_essenceeternalsmall.jpg",
+    "Heart of Fire": "spell_fire_lavaspawn.jpg",
+    "Core of Earth": "inv_stone_05.jpg",
+    "Globe of Water": "inv_misc_orb_01.jpg",
+    "Breath of Wind": "spell_nature_cyclone.jpg",
+    "Ichor of Undeath": "inv_misc_slime_01.jpg",
+    "Vision Dust": "inv_enchant_dustvision.jpg",
+    "Fire Oil": "inv_potion_38.jpg",
+    "Lesser Astral Essence": "inv_enchant_essenceastralsmall.jpg",
+    "Soul Dust": "inv_enchant_dustsoul.jpg",
+    "Mote of Magic": "inv_elemental_mote_mana.jpg",
+    "Skin of Shadow": "inv_misc_shadowegg.jpg",
+    "Stratholme Holy Water": "inv_potion_75.jpg",
+    "Frayed Abomination Stitching": "inv_misc_pelt_boar_ruin_03.jpg",
+    "Death Lotus": "inv_nulllotus_void.jpg",
+    "Larval Acid": "inv_potion_22.jpg",
+    "Wildvine": "inv_misc_herb_03.jpg",
+    "Blue Sapphire": "inv_misc_gem_sapphire_02.jpg",
+    "Sulfuric Acid": "trade_alchemy.jpg",
+    "Magenta Dye": "inv_inscription_inkpurple02.jpg",
+    "Cerulean Dye": "inv_inscription_inkcerulean01.jpg",
+    "Pyrite": "inv_ore_pyrite_nugget.jpg",
+    "Rosecap": "inv_misc_herb_talandrasrose.jpg",
+    "Bauxite": "inv_ore_manticytenugget.jpg",
+    "Maple Seed": "inv_misc_food_02.jpg",
+    "Empty Vial": "inv_potion_84.jpg",
+    "Leaded Vial": "inv_potion_85.jpg",
+    "Stranglethorn Seed": "inv_misc_food_02.jpg",
+    "Crystal Vial": "inv_potion_86.jpg",
+    "Firebloom": "inv_misc_herb_19.jpg",
+    "Imbued Vial": "inv_potion_87.jpg",
+    "Copper Rod": "inv_misc_flute_01.jpg",
+    "Silver Rod": "inv_staff_01.jpg",
+    "Shadowgem": "inv_misc_gem_amethyst_01.jpg",
+    "Golden Rod": "inv_staff_10.jpg",
+    "Iridescent Pearl": "inv_misc_gem_pearl_02.jpg",
+    "Truesilver Rod": "inv_staff_11.jpg",
+    "Black Pearl": "inv_misc_gem_pearl_01.jpg",
+    "Greater Mystic Essence": "inv_enchant_essencemysticallarge.jpg",
+    "Arcanite Rod": "inv_staff_19.jpg",
+    "Rugged Leather": "inv_misc_leatherscrap_02.jpg",
+    "Thorium Bar": "inv_ingot_07.jpg",
+    "Simple Wood": "inv_tradeskillitem_01.jpg",
+    "Star Wood": "inv_tradeskillitem_03.jpg"
+  },
+  "i18n": {
+    "zh-Hant": {
+      "name": "附魔",
+      "categories": {
+        "Leveling route 1–300": "1–300 升級路線",
+        "Weapon Enchants": "武器附魔",
+        "Two-Handed Weapon Enchants": "雙手武器附魔",
+        "Chest Enchants": "胸甲附魔",
+        "Cloak Enchants": "披風附魔",
+        "Bracer Enchants": "護腕附魔",
+        "Glove Enchants": "手套附魔",
+        "Boots Enchants": "靴子附魔",
+        "Shield Enchants": "盾牌附魔",
+        "Off-Hand Enchants": "副手附魔",
+        "Amulet Enchants": "護符附魔",
+        "Wizard Oils": "巫師之油",
+        "Runed Enchanting Rods": "符文附魔棒",
+        "Reagents": "材料",
+        "Wands": "魔杖"
+      },
+      "requires": {
+        "Runed Arcanite Rod": "符文奧金棒",
+        "Runed Truesilver Rod": "符文真銀棒",
+        "Runed Golden Rod": "符文金棒",
+        "Runed Silver Rod": "符文銀棒",
+        "Runed Copper Rod": "符文銅棒",
+        "Arcane Forge and Runed Arcanite Rod": "秘法熔爐和符文奧金棒"
+      },
+      "sources": {
+        "WoW Forever client data via The Forever Era": "《魔獸世界：永恆》用戶端資料（取自 The Forever Era）"
+      },
+      "materials": {
+        "Large Brilliant Shard": "大塊魔光碎片",
+        "Righteous Orb": "正義寶珠",
+        "Greater Eternal Essence": "強效不滅精華",
+        "Living Essence": "生命精華",
+        "Essence of Water": "水之精華",
+        "Essence of Undeath": "死靈精華",
+        "Illusion Dust": "幻影之塵",
+        "Essence of Fire": "火焰精華",
+        "Essence of Air": "空氣精華",
+        "Golden Pearl": "金珍珠",
+        "Essence of Earth": "大地精華",
+        "Small Brilliant Shard": "小塊魔光碎片",
+        "Icecap": "冰蓋草",
+        "Small Radiant Shard": "小塊強光碎片",
+        "Fel Crystal": "惡魔水晶",
+        "Azerothium Bar": "艾澤源質錠",
+        "Stranglevine": "窒息藤蔓",
+        "Nexus Crystal": "聯結水晶",
+        "Torbernite": "銅鈾雲母",
+        "Blood of Heroes": "英雄之血",
+        "Purple Lotus": "紫蓮花",
+        "Large Radiant Shard": "大塊強光碎片",
+        "Dream Dust": "夢境之塵",
+        "Greater Nether Essence": "強效虛空精華",
+        "Lesser Mystic Essence": "次級秘法精華",
+        "Greater Astral Essence": "強效星界精華",
+        "Strange Dust": "奇異之塵",
+        "Lesser Magic Essence": "次級魔法精華",
+        "Guardian Stone": "守護之石",
+        "Black Lotus": "黑蓮花",
+        "Black Diamond": "黑鑽石",
+        "Lesser Eternal Essence": "次級不滅精華",
+        "Heart of Fire": "火焰之心",
+        "Core of Earth": "大地之核",
+        "Globe of Water": "純水之球",
+        "Breath of Wind": "風之氣息",
+        "Ichor of Undeath": "亡靈腐液",
+        "Vision Dust": "幻象之塵",
+        "Fire Oil": "火焰之油",
+        "Lesser Astral Essence": "次級星界精華",
+        "Soul Dust": "靈魂之塵",
+        "Mote of Magic": "魔法微粒",
+        "Skin of Shadow": "暗影之皮",
+        "Stratholme Holy Water": "斯坦索姆聖水",
+        "Frayed Abomination Stitching": "磨損的憎惡縫合線",
+        "Death Lotus": "死亡蓮花",
+        "Larval Acid": "幼蟲酸液",
+        "Wildvine": "野葡萄藤",
+        "Blue Sapphire": "藍寶石",
+        "Sulfuric Acid": "硫酸",
+        "Magenta Dye": "洋紅染料",
+        "Cerulean Dye": "天藍染料",
+        "Pyrite": "黃鐵",
+        "Rosecap": "玫瑰冠草",
+        "Bauxite": "鋁土礦",
+        "Maple Seed": "楓樹種子",
+        "Empty Vial": "空瓶",
+        "Leaded Vial": "鉛瓶",
+        "Stranglethorn Seed": "荊棘種子",
+        "Crystal Vial": "水晶瓶",
+        "Firebloom": "火焰花",
+        "Imbued Vial": "灌魔之瓶",
+        "Copper Rod": "銅棒",
+        "Silver Rod": "銀棒",
+        "Shadowgem": "暗影石",
+        "Golden Rod": "金棒",
+        "Iridescent Pearl": "彩色珍珠",
+        "Truesilver Rod": "真銀棒",
+        "Black Pearl": "黑珍珠",
+        "Greater Mystic Essence": "強效秘法精華",
+        "Arcanite Rod": "奧金棒",
+        "Rugged Leather": "硬甲皮",
+        "Thorium Bar": "瑟銀錠",
+        "Simple Wood": "普通木柴",
+        "Star Wood": "星木"
+      }
+    }
+  },
+  "levelingRoute": {
+    "name": "Leveling route 1–300",
+    "steps": [
+      {
+        "recipe": "enchant-bracer-inferior-stamina",
+        "from": 1,
+        "to": 20,
+        "crafts": 19
+      },
+      {
+        "recipe": "enchant-bracer-minor-deflect",
+        "from": 20,
+        "to": 80,
+        "crafts": 60
+      },
+      {
+        "recipe": "enchant-chest-inferior-stamina",
+        "from": 80,
+        "to": 90,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-bracer-minor-deflect",
+        "from": 90,
+        "to": 100,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-chest-minor-absorption",
+        "from": 100,
+        "to": 110,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-bracer-minor-stamina",
+        "from": 110,
+        "to": 120,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-chest-lesser-stamina",
+        "from": 120,
+        "to": 125,
+        "crafts": 7
+      },
+      {
+        "recipe": "greater-magic-wand",
+        "from": 125,
+        "to": 130,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-shield-minor-stamina",
+        "from": 130,
+        "to": 150,
+        "crafts": 27
+      },
+      {
+        "recipe": "enchant-cloak-lesser-fire-resistance",
+        "from": 150,
+        "to": 155,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-bracer-lesser-stamina",
+        "from": 155,
+        "to": 175,
+        "crafts": 27
+      },
+      {
+        "recipe": "enchant-chest-intellect",
+        "from": 175,
+        "to": 190,
+        "crafts": 20
+      },
+      {
+        "recipe": "enchant-boots-lesser-agility",
+        "from": 190,
+        "to": 200,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-bracer-strength",
+        "from": 200,
+        "to": 220,
+        "crafts": 27
+      },
+      {
+        "recipe": "enchant-chest-greater-intellect",
+        "from": 220,
+        "to": 225,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-cloak-greater-defense",
+        "from": 225,
+        "to": 245,
+        "crafts": 27
+      },
+      {
+        "recipe": "enchant-gloves-agility",
+        "from": 245,
+        "to": 250,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-boots-stamina",
+        "from": 250,
+        "to": 255,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-chest-superior-intellect",
+        "from": 255,
+        "to": 270,
+        "crafts": 20
+      },
+      {
+        "recipe": "enchant-boots-agility",
+        "from": 270,
+        "to": 275,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-2h-weapon-greater-impact",
+        "from": 275,
+        "to": 280,
+        "crafts": 7
+      },
+      {
+        "recipe": "enchant-gloves-minor-haste",
+        "from": 280,
+        "to": 290,
+        "crafts": 14
+      },
+      {
+        "recipe": "enchant-boots-spirit",
+        "from": 290,
+        "to": 295,
+        "crafts": 5
+      },
+      {
+        "recipe": "enchant-cloak-superior-defense",
+        "from": 295,
+        "to": 300,
+        "crafts": 5
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "id": "enchant-weapon-crusader",
+      "name": "Enchant Weapon - Crusader",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 75 to 125 and increases Strength by 100 for 15 sec.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 十字軍",
+          "description": "永久性地為一把近戰武器附魔，使它獲得在攻擊時經常性地為你回復75到125點生命力，並使你的力量提高100點，持續15秒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-crusader/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-crusader/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Righteous Orb",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-healing-power",
+      "name": "Enchant Weapon - Healing Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Melee Weapon to add up to 55 points of healing to healing spells and up to 19 points of damage to damage spells.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 治療能量",
+          "description": "永久性地為一把近戰武器附魔，使其獲得治療法術效果提高最多55點和傷害法術提高最多19點傷害的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-healing-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-healing-power/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 8
+        },
+        {
+          "name": "Living Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 6
+        },
+        {
+          "name": "Righteous Orb",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-lifestealing",
+      "name": "Enchant Weapon - Lifestealing",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a melee weapon to often steal life from the enemy and give it to the wielder.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 生命偷取",
+          "description": "永久性地為一把近戰武器附魔，使它可從敵人那兒偷取生命力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-lifestealing/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-lifestealing/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Essence of Undeath",
+          "quantity": 6
+        },
+        {
+          "name": "Living Essence",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-mighty-intellect",
+      "name": "Enchant Weapon - Mighty Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a melee weapon to grant +22 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 強效智力",
+          "description": "永久性地為一件近戰武器附魔，使其獲得+22智力的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-mighty-intellect/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-mighty-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 15
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 12
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-mighty-spirit",
+      "name": "Enchant Weapon - Mighty Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a melee weapon to grant +22 Spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 強效精神",
+          "description": "永久性地為一件近戰武器附魔，使其獲得精神提高22點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-mighty-spirit/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-mighty-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 10
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 8
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-spell-power",
+      "name": "Enchant Weapon - Spell Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Melee Weapon to add up to 30 damage to spells.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 法術能量",
+          "description": "永久性地為一把近戰武器附魔，使它獲得法術傷害提高最多30點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-spell-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-spell-power/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 12
+        },
+        {
+          "name": "Essence of Fire",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 4
+        },
+        {
+          "name": "Golden Pearl",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-superior-striking",
+      "name": "Enchant Weapon - Superior Striking",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Melee Weapon to do 5 additional points of damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 超強打擊",
+          "description": "永久性地為一把近戰武器附魔，使它獲得傷害+5的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-superior-striking/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-superior-striking/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-unholy-weapon",
+      "name": "Enchant Weapon - Unholy Weapon",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 邪能",
+          "description": "永久性地為一把近戰武器附魔，使它可詛咒目標，減少目標的近戰傷害。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-unholy-weapon/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-unholy-weapon/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Undeath",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-agility",
+      "name": "Enchant Weapon - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Permanently enchant a melee weapon to grant +15 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 敏捷",
+          "description": "永久性地為一件近戰武器附魔，使其獲得+15敏捷的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-agility/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-agility/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-strength",
+      "name": "Enchant Weapon - Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Permanently enchant a melee weapon to grant +15 strength.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 力量",
+          "description": "永久性地為一件近戰武器附魔，使其獲得+15力量的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-strength/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-strength/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Earth",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-icy-chill",
+      "name": "Enchant Weapon - Icy Chill",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 285,
+      "description": "Permanently enchant a melee weapon to often chill the target reducing their movement and attack speed.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 冰寒",
+          "description": "永久性地為一把近戰武器附魔，使它能釋放冰寒，使目標的移動和攻擊速度減慢。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-icy-chill/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-icy-chill/"
+      },
+      "materials": [
+        {
+          "name": "Small Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 1
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 1
+        },
+        {
+          "name": "Icecap",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-weapon-fiery-weapon",
+      "name": "Enchant Weapon - Fiery Weapon",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Weapon Enchants",
+      "status": "confirmed",
+      "skill": 265,
+      "description": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔武器 - 灼熱武器",
+          "description": "永久性地為一把近戰武器附魔，使它獲得附加40點火焰傷害的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-weapon-fiery-weapon/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-weapon-fiery-weapon/"
+      },
+      "materials": [
+        {
+          "name": "Small Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Essence of Fire",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-major-intellect",
+      "name": "Enchant 2H Weapon - Major Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 極效智力",
+          "description": "永久性地為一把雙手近戰武器附魔，使它獲得智力+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-major-intellect/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-major-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 12
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-major-spirit",
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 極效精神",
+          "description": "永久性地為一把雙手近戰武器附魔，使它獲得精神+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-major-spirit/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-major-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 12
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-mighty-healing-power",
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
+      "i18n": {
+        "zh-Hant": {
+          "description": "永久性地為一把近戰武器附魔，使治療效果最多提高100點，傷害最多提高34點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-mighty-healing-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-mighty-healing-power/"
+      },
+      "materials": [
+        {
+          "name": "Fel Crystal",
+          "quantity": 4
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Azerothium Bar",
+          "quantity": 4
+        },
+        {
+          "name": "Stranglevine",
+          "quantity": 4
+        },
+        {
+          "name": "Nexus Crystal",
+          "quantity": 4
+        },
+        {
+          "name": "Torbernite",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-mighty-spell-power",
+      "name": "Enchant 2H Weapon - Mighty Spell Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
+      "i18n": {
+        "zh-Hant": {
+          "description": "永久性地為一把近戰武器附魔，使傷害和治療效果最多提高55點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-mighty-spell-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-mighty-spell-power/"
+      },
+      "materials": [
+        {
+          "name": "Fel Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Essence of Earth",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Undeath",
+          "quantity": 4
+        },
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Torbernite",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-spellblasting",
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 法術衝擊",
+          "description": "永久性地為一把雙手武器附魔，使其提高65點法術能量。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-spellblasting/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-spellblasting/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 24
+        },
+        {
+          "name": "Blood of Heroes",
+          "quantity": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-superior-impact",
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant a two-handed melee weapon to do +9 damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 超強衝擊",
+          "description": "永久性地為一把雙手近戰武器附魔，使它獲得傷害+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-superior-impact/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-superior-impact/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-agility",
+      "name": "Enchant 2H Weapon - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 敏捷",
+          "description": "永久性地為一把雙手近戰武器附魔，使它獲得敏捷+25的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-agility/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-agility/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 10
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 14
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-2h-weapon-greater-impact",
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Two-Handed Weapon Enchants",
+      "status": "confirmed",
+      "skill": 240,
+      "description": "Permanently enchant a two-handed melee weapon to do +7 damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔雙手武器 - 強效衝擊",
+          "description": "永久性地為一把雙手近戰武器附魔，使它獲得傷害+7的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-2h-weapon-greater-impact/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-2h-weapon-greater-impact/"
+      },
+      "materials": [
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 1
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-greater-stats",
+      "name": "Enchant Chest - Greater Stats",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a piece of chest armor to grant +4 to all stats.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 強效屬性",
+          "description": "永久性地為一件胸甲附魔，使它獲得所有屬性+4的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-greater-stats/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-greater-stats/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 15
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-major-intellect",
+      "name": "Enchant Chest - Major Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Permanently enchant a piece of chest armor to give +10 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 極效智力",
+          "description": "永久性地為一件胸甲附魔，使其獲得智力提高10點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-major-intellect/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-major-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 3
+        },
+        {
+          "name": "Small Brilliant Shard",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-major-stamina",
+      "name": "Enchant Chest - Major Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "skill": 275,
+      "description": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 極效耐力",
+          "description": "永久性地為一件胸甲附魔，使其獲得耐力提高10點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-major-stamina/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-major-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 6
+        },
+        {
+          "name": "Small Brilliant Shard",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-superior-intellect",
+      "name": "Enchant Chest - Superior Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a piece of chest armor to give +8 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 超強智力",
+          "description": "永久性地為一件胸甲附魔，使其獲得智力提高8點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-superior-intellect/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-superior-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-greater-intellect",
+      "name": "Enchant Chest - Greater Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a piece of chest armor to give +6 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 強效智力",
+          "description": "永久性地為一件胸甲附魔，使其獲得智力提高6點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-greater-intellect/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-greater-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Mystic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-intellect",
+      "name": "Enchant Chest - Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 智力",
+          "description": "永久性地為一件胸甲附魔，使其獲得智力提高4點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-intellect/"
+        }
+      },
+      "requires": "Runed Silver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Greater Astral Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-lesser-stamina",
+      "name": "Enchant Chest - Lesser Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 次級耐力",
+          "description": "永久性地為一件胸甲附魔，使其獲得耐力提高3點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-lesser-stamina/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-lesser-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-minor-absorption",
+      "name": "Enchant Chest - Minor Absorption",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "skill": 40,
+      "description": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 初級吸收",
+          "description": "為一件胸甲附魔，使其每次被擊中時都有2%的機率吸收10點傷害。每5秒只能觸發一次。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-minor-absorption/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-minor-absorption/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-chest-inferior-stamina",
+      "name": "Enchant Chest - Inferior Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Chest Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔胸甲 - 下級耐力",
+          "description": "永久性地為一件胸甲附魔，使其獲得耐力提高2點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-chest-inferior-stamina/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-chest-inferior-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-agility",
+      "name": "Enchant Cloak - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Cloak to add 5 to agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 敏捷",
+          "description": "永久性地為一件披風附魔，使其提高5點敏捷。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-agility/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-agility/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 3
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 9
+        },
+        {
+          "name": "Essence of Fire",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-dodge",
+      "name": "Enchant Cloak - Dodge",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a cloak to give a 1% chance to dodge.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 閃躲",
+          "description": "給一條披風永久性地附魔，使裝備它的人物獲得閃躲機率提高1%的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-dodge/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-dodge/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Guardian Stone",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-greater-fire-resistance",
+      "name": "Enchant Cloak - Greater Fire Resistance",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a cloak to give 15 fire resistance.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 強效火焰抗性",
+          "description": "給一條披風永久性地附魔，使裝備它的人物獲得火焰抗性提高15點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-greater-fire-resistance/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-greater-fire-resistance/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Essence of Fire",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-greater-nature-resistance",
+      "name": "Enchant Cloak - Greater Nature Resistance",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a cloak to give 15 nature resistance.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 強效自然抗性",
+          "description": "給一條披風永久性地附魔，使裝備它的人物獲得自然抗性提高15點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-greater-nature-resistance/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-greater-nature-resistance/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Living Essence",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-stealth",
+      "name": "Enchant Cloak - Stealth",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a cloak to give an increase to your stealth as if you were 1 level higher.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 潛行",
+          "description": "永久性地為一件披風附魔，使你的潛行能力提高，效果相當於角色等級提高1級。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-stealth/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-stealth/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Black Lotus",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-subtlety",
+      "name": "Enchant Cloak - Subtlety",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a cloak to decrease threat caused by the wearer by 2%.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 狡詐",
+          "description": "給一條披風永久性地附魔，使裝備它的人物獲得對怪物所造成的威脅值降低2%的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-subtlety/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-subtlety/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 4
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Black Diamond",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-greater-resistance",
+      "name": "Enchant Cloak - Greater Resistance",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 265,
+      "description": "Permanently enchant a cloak to give 5 to all resistances.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 強效抗性",
+          "description": "永久性地為一件披風附魔，使它獲得所有魔法抗性+5的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-greater-resistance/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-greater-resistance/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Eternal Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Heart of Fire",
+          "quantity": 1
+        },
+        {
+          "name": "Core of Earth",
+          "quantity": 1
+        },
+        {
+          "name": "Globe of Water",
+          "quantity": 1
+        },
+        {
+          "name": "Breath of Wind",
+          "quantity": 1
+        },
+        {
+          "name": "Ichor of Undeath",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-superior-defense",
+      "name": "Enchant Cloak - Superior Defense",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 285,
+      "description": "Permanently enchant a cloak to give 70 additional armor.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 超級防禦",
+          "description": "永久性地為一件披風附魔，使其獲得護甲值提高70點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-superior-defense/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-superior-defense/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-greater-defense",
+      "name": "Enchant Cloak - Greater Defense",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 205,
+      "description": "Permanently enchant a cloak to give 60 additional armor.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 強效防禦",
+          "description": "永久性地為一件披風附魔，使其獲得護甲值提高60點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-greater-defense/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-greater-defense/"
+      },
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-lesser-fire-resistance",
+      "name": "Enchant Cloak - Lesser Fire Resistance",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "skill": 125,
+      "description": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 次級火焰抗性",
+          "description": "永久性地為一件披風附魔，使其獲得火焰抗性提高10點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-lesser-fire-resistance/"
+        }
+      },
+      "requires": "Runed Silver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-lesser-fire-resistance/"
+      },
+      "materials": [
+        {
+          "name": "Fire Oil",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Astral Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-cloak-minor-protection",
+      "name": "Enchant Cloak - Minor Protection",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Cloak Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant a cloak to increase armor by 10.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔披風 - 初級防護",
+          "description": "永久性地為一件披風附魔，使護甲值提高10點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-cloak-minor-protection/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-cloak-minor-protection/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-greater-spellpower",
+      "name": "Enchant Bracer - Greater Spellpower",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant Bracers to add 16 to spell power.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 強效法術能量",
+          "description": "永久性地為一副護腕附魔，使其提高16點法術能量。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-greater-spellpower/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-greater-spellpower/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 3
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 9
+        },
+        {
+          "name": "Essence of Undeath",
+          "quantity": 12
+        },
+        {
+          "name": "Purple Lotus",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-healing-power",
+      "name": "Enchant Bracer - Healing Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant bracers to increase the effects of your healing spells by up to 24 and the effects of your damage spells by up to 8.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 治療能力",
+          "description": "永久性地為一副護腕附魔，使其獲得令你的治療法術效果最多提高24點、傷害法術效果最多提高8點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-healing-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-healing-power/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 20
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Living Essence",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-deflection",
+      "name": "Enchant Bracer - Superior Deflection",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant bracers to give +9 defense skill.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強偏斜",
+          "description": "永久性地為一副護腕附魔，使它們獲得防禦技能+9點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-deflection/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-deflection/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-intellect",
+      "name": "Enchant Bracer - Superior Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant bracers to give +9 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強智力",
+          "description": "永久性地為一副護腕附魔，使它們獲得智力+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-intellect/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-stamina",
+      "name": "Enchant Bracer - Superior Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant bracers to give +9 Stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強耐力",
+          "description": "永久性地為一副護腕附魔，使其獲得耐力+9點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-stamina/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-agility",
+      "name": "Enchant Bracer - Superior Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant bracers to give +9 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強敏捷",
+          "description": "永久性地為一副護腕附魔，使它們獲得敏捷+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-agility/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-agility/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 3
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-strength",
+      "name": "Enchant Bracer - Superior Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant bracers to give +9 Strength.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強力量",
+          "description": "永久性地為一副護腕附魔，使它們獲得力量+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-strength/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-strength/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 6
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-mana-regeneration",
+      "name": "Enchant Bracer - Mana Regeneration",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 法力回復",
+          "description": "永久性地為一副護腕附魔，使其獲得每5秒恢復4點法力的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-mana-regeneration/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-mana-regeneration/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 16
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-superior-spirit",
+      "name": "Enchant Bracer - Superior Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 270,
+      "description": "Permanently enchant bracers to give +9 Spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 超強精神",
+          "description": "永久性地為一副護腕附魔，使其獲得精神+9點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-superior-spirit/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-superior-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Eternal Essence",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 7
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-strength",
+      "name": "Enchant Bracer - Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 180,
+      "description": "Permanently enchant bracers to give +5 Strength.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 力量",
+          "description": "永久性地為一副護腕附魔，使其獲得力量+5點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-strength/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-strength/"
+      },
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-lesser-stamina",
+      "name": "Enchant Bracer - Lesser Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 130,
+      "description": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 次級耐力",
+          "description": "永久性地為一副護腕附魔，使其獲得耐力提高4點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-lesser-stamina/"
+        }
+      },
+      "requires": "Runed Silver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-lesser-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-minor-stamina",
+      "name": "Enchant Bracer - Minor Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 50,
+      "description": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 初級耐力",
+          "description": "永久性地為一副護腕附魔，使其獲得耐力提高3點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-minor-stamina/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-minor-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-inferior-stamina",
+      "name": "Enchant Bracer - Inferior Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 1,
+      "description": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 下級耐力",
+          "description": "永久性地為一副護腕附魔，使其獲得耐力提高2點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-inferior-stamina/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-inferior-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Mote of Magic",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-bracer-minor-deflect",
+      "name": "Enchant Bracer - Minor Deflect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Bracer Enchants",
+      "status": "confirmed",
+      "skill": 1,
+      "description": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔護腕 - 初級偏斜",
+          "description": "永久性地為一副護腕附魔，使其獲得防禦提高3點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-bracer-minor-deflect/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-bracer-minor-deflect/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-arcane-power",
+      "name": "Enchant Gloves - Arcane Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase arcane damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 秘法能量",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得秘法法術和技能所造成的傷害最多提高20點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-arcane-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-arcane-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 5
+        },
+        {
+          "name": "Skin of Shadow",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-fire-power",
+      "name": "Enchant Gloves - Fire Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase fire damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 火焰能量",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得火焰法術和技能所造成的傷害提高最多20點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-fire-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-fire-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 10
+        },
+        {
+          "name": "Essence of Fire",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-frost-power",
+      "name": "Enchant Gloves - Frost Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase frost damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 冰霜能量",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得冰霜法術和技能所造成的傷害提高最多20點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-frost-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-frost-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 10
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-healing-power",
+      "name": "Enchant Gloves - Healing Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase the caster's healing spells by up to 35 and damage spells by up to 12.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 治療能量",
+          "description": "永久性地為一雙手套附魔，使施法者的治療法術最多提高35點，傷害法術最多提高12點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-healing-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-healing-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Righteous Orb",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-holy-power",
+      "name": "Enchant Gloves - Holy Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase holy damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 神聖能量",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得神聖法術和技能所造成的傷害最多提高20點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-holy-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-holy-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 5
+        },
+        {
+          "name": "Stratholme Holy Water",
+          "quantity": 2
+        },
+        {
+          "name": "Frayed Abomination Stitching",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-natural-power",
+      "name": "Enchant Gloves - Natural Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase Nature damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 自然能量",
+          "description": "永久性地為一雙手套附魔，使自然傷害最多提高20點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-natural-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-natural-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 5
+        },
+        {
+          "name": "Death Lotus",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-shadow-power",
+      "name": "Enchant Gloves - Shadow Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase shadow damage by up to 20.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 暗影能量",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得暗影法術和技能所造成的傷害提高最多20點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-shadow-power/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-shadow-power/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 10
+        },
+        {
+          "name": "Essence of Undeath",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-superior-agility",
+      "name": "Enchant Gloves - Superior Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase agility by 15.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 超強敏捷",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得敏捷提高15點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-superior-agility/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-superior-agility/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 8
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-superior-strength",
+      "name": "Enchant Gloves - Superior Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase Strength by 15.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 超強力量",
+          "description": "永久性地為一雙手套附魔，使力量提高15點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-superior-strength/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-superior-strength/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 4
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 8
+        },
+        {
+          "name": "Essence of Earth",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-threat",
+      "name": "Enchant Gloves - Threat",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant gloves to increase threat from all attacks and spells by 2%.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 威脅",
+          "description": "給一雙手套永久性地附魔，使裝備它的人物獲得對怪物所造成的威脅值提高2%的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-threat/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-threat/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 4
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Larval Acid",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-greater-strength",
+      "name": "Enchant Gloves - Greater Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant gloves to grant +10 Strength.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 強效力量",
+          "description": "永久性地為一雙手套附魔，使其獲得力量提高10點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-greater-strength/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-greater-strength/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-lotus-claw",
+      "name": "Enchant Gloves - Lotus Claw",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 蓮花利爪",
+          "description": "永久性地為一雙手套附魔，使其在海加爾採集任何草藥時有低機率獲得死亡蓮花。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-lotus-claw/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-lotus-claw/"
+      },
+      "materials": [
+        {
+          "name": "Death Lotus",
+          "quantity": 1
+        },
+        {
+          "name": "Small Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 12
+        },
+        {
+          "name": "Lesser Eternal Essence",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-minor-haste",
+      "name": "Enchant Gloves - Minor Haste",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 初級加速",
+          "description": "永久性地為一雙手套附魔，使其獲得攻擊和施放速度+1%的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-minor-haste/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-minor-haste/"
+      },
+      "materials": [
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 1
+        },
+        {
+          "name": "Wildvine",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-gloves-agility",
+      "name": "Enchant Gloves - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Glove Enchants",
+      "status": "confirmed",
+      "description": "Permanently enchant gloves to grant +7 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔手套 - 敏捷",
+          "description": "永久性地為一雙手套附魔，使其獲得敏捷提高7點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-gloves-agility/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-gloves-agility/"
+      },
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-greater-agility",
+      "name": "Enchant Boots - Greater Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Permanently enchant boots to give +7 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 強效敏捷",
+          "description": "永久性地為一雙靴子附魔，使它們獲得敏捷+7的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-greater-agility/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-greater-agility/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-speed",
+      "name": "Enchant Boots - Speed",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 280,
+      "description": "Permanently enchant boots to increase movement speed by 8%.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 加速",
+          "description": "永久性地為一雙靴子附魔，提高8%移動速度。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-speed/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-speed/"
+      },
+      "materials": [
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 8
+        },
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 2
+        },
+        {
+          "name": "Blue Sapphire",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-greater-stamina",
+      "name": "Enchant Boots - Greater Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 260,
+      "description": "Permanently enchant boots to give +7 Stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 強效耐力",
+          "description": "永久性地為一雙靴子附魔，使它們獲得耐力+7的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-greater-stamina/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-greater-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Dream Dust",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-spirit",
+      "name": "Enchant Boots - Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 275,
+      "description": "Permanently enchant boots to give +5 Spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 精神",
+          "description": "永久性地為一雙靴子附魔，使它們獲得精神+5的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-spirit/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 2
+        },
+        {
+          "name": "Lesser Eternal Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-agility",
+      "name": "Enchant Boots - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 235,
+      "description": "Permanently enchant boots to give +5 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 敏捷",
+          "description": "永久性地為一雙靴子附魔，使它們獲得敏捷+5的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-agility/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-agility/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-stamina",
+      "name": "Enchant Boots - Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 215,
+      "description": "Permanently enchant boots to give +5 Stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 耐力",
+          "description": "永久性地為一雙靴子附魔，使它們獲得耐力+5的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-stamina/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-boots-lesser-agility",
+      "name": "Enchant Boots - Lesser Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Boots Enchants",
+      "status": "confirmed",
+      "skill": 160,
+      "description": "Permanently enchant boots to give +4 Agility.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔靴子 - 次級敏捷",
+          "description": "永久性地為一雙靴子附魔，使其獲得敏捷提高4點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-boots-lesser-agility/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-boots-lesser-agility/"
+      },
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-shield-critical-strike",
+      "name": "Enchant Shield - Critical Strike",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Shield Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Shield to add 1% critical strike chance.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔盾牌 - 致命一擊",
+          "description": "永久性地為一面盾牌附魔，使其提高1%致命一擊機率。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-shield-critical-strike/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-shield-critical-strike/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 5
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 15
+        },
+        {
+          "name": "Blood of Heroes",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-shield-excellent-stamina",
+      "name": "Enchant Shield - Excellent Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Shield Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant a Shield to add 12 to stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔盾牌 - 頂級耐力",
+          "description": "永久性地為一面盾牌附魔，使其提高12點耐力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-shield-excellent-stamina/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-shield-excellent-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 18
+        },
+        {
+          "name": "Essence of Earth",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-shield-superior-spirit",
+      "name": "Enchant Shield - Superior Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Shield Enchants",
+      "status": "confirmed",
+      "skill": 280,
+      "description": "Permanently enchant a shield to give +9 Spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔盾牌 - 超強精神",
+          "description": "永久性地為一面盾牌附魔，使它獲得精神+9的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-shield-superior-spirit/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-shield-superior-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 2
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-shield-greater-stamina",
+      "name": "Enchant Shield - Greater Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Shield Enchants",
+      "status": "confirmed",
+      "skill": 265,
+      "description": "Permanently enchant a shield to give +9 Stamina.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔盾牌 - 強效耐力",
+          "description": "永久性地為一面盾牌附魔，使其獲得耐力提高9點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-shield-greater-stamina/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-shield-greater-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Dream Dust",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": "enchant-shield-minor-stamina",
+      "name": "Enchant Shield - Minor Stamina",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Shield Enchants",
+      "status": "confirmed",
+      "skill": 105,
+      "description": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔盾牌 - 初級耐力",
+          "description": "永久性地為一面盾牌附魔，使其獲得耐力提高3點的效果。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-shield-minor-stamina/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-shield-minor-stamina/"
+      },
+      "materials": [
+        {
+          "name": "Lesser Astral Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Strange Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-off-hand-excellent-spirit",
+      "name": "Enchant Off-Hand - Excellent Spirit",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Off-Hand Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant an Off-Hand to add 12 to spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔副手物品 - 頂級精神",
+          "description": "永久性地為一個副手物品附魔，使其提高12點精神。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-off-hand-excellent-spirit/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-off-hand-excellent-spirit/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 18
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-off-hand-superior-intellect",
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Off-Hand Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant an Off-Hand to add 9 to intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔副手物品 - 超強智力",
+          "description": "永久性地為一個副手物品附魔，使其提高9點智力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-off-hand-superior-intellect/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-off-hand-superior-intellect/"
+      },
+      "materials": [
+        {
+          "name": "Nexus Crystal",
+          "quantity": 2
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 18
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-off-hand-wisdom",
+      "name": "Enchant Off-Hand - Wisdom",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Off-Hand Enchants",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔副手物品 - 智慧",
+          "description": "永久性地為一個副手物品附魔，使其提高6點智力和5點精神。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-off-hand-wisdom/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-off-hand-wisdom/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 6
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 18
+        },
+        {
+          "name": "Essence of Air",
+          "quantity": 1
+        },
+        {
+          "name": "Essence of Water",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchant-necklace-agility",
+      "name": "Enchant Necklace - Agility",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Amulet Enchants",
+      "status": "confirmed",
+      "skill": 210,
+      "description": "Permanently enchant a necklace to increase Agility by 5.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔項鍊 - 敏捷",
+          "description": "永久性地為一條項鍊附魔，使敏捷提高5點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-necklace-agility/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-necklace-agility/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 2
+        },
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 6
+        },
+        {
+          "name": "Sulfuric Acid",
+          "quantity": 4
+        },
+        {
+          "name": "Magenta Dye",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-necklace-deflection",
+      "name": "Enchant Necklace - Deflection",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Amulet Enchants",
+      "status": "confirmed",
+      "skill": 210,
+      "description": "Permanently enchant a necklace to increase defense skill by 5.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔項鍊 - 偏斜",
+          "description": "永久性地為一條項鍊附魔，使防禦技能提高5點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-necklace-deflection/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-necklace-deflection/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 8
+        },
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 2
+        },
+        {
+          "name": "Cerulean Dye",
+          "quantity": 2
+        },
+        {
+          "name": "Magenta Dye",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-necklace-healing-power",
+      "name": "Enchant Necklace - Healing Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Amulet Enchants",
+      "status": "confirmed",
+      "skill": 210,
+      "description": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔項鍊 - 治療能量",
+          "description": "永久性地為一條項鍊附魔，使治療效果最多提高11點，法術傷害最多提高4點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-necklace-healing-power/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-necklace-healing-power/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 3
+        },
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 4
+        },
+        {
+          "name": "Pyrite",
+          "quantity": 4
+        },
+        {
+          "name": "Rosecap",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "enchant-necklace-spell-power",
+      "name": "Enchant Necklace - Spell Power",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Amulet Enchants",
+      "status": "confirmed",
+      "skill": 210,
+      "description": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔項鍊 - 法術能量",
+          "description": "永久性地為一條項鍊附魔，使法術傷害和治療效果最多提高6點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-necklace-spell-power/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-necklace-spell-power/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 5
+        },
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 8
+        },
+        {
+          "name": "Cerulean Dye",
+          "quantity": 2
+        },
+        {
+          "name": "Magenta Dye",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "enchant-necklace-strength",
+      "name": "Enchant Necklace - Strength",
+      "icon": "spell_holy_greaterheal.jpg",
+      "category": "Amulet Enchants",
+      "status": "confirmed",
+      "skill": 210,
+      "description": "Permanently enchant a necklace to increase Strength by 5.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "附魔項鍊 - 力量",
+          "description": "永久性地為一條項鍊附魔，使力量提高5點。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchant-necklace-strength/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchant-necklace-strength/"
+      },
+      "materials": [
+        {
+          "name": "Greater Nether Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Large Radiant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 10
+        },
+        {
+          "name": "Sulfuric Acid",
+          "quantity": 4
+        },
+        {
+          "name": "Bauxite",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "minor-wizard-oil",
+      "name": "Minor Wizard Oil",
+      "icon": "inv_poison_mindnumbing.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 5,
+      "description": "While applied to target weapon it increases spell damage and healing by up to 8. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "初級巫師之油",
+          "description": "使用於目標武器上，使法術傷害與治療效果最多提高8點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/minor-wizard-oil/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/minor-wizard-oil/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 1
+        },
+        {
+          "name": "Maple Seed",
+          "quantity": 1
+        },
+        {
+          "name": "Empty Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "minor-mana-oil",
+      "name": "Minor Mana Oil",
+      "icon": "inv_potion_98.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 150,
+      "description": "While applied to target weapon it restores 5 mana to the caster every 5 seconds and increases healing done by up to 10. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "初級法力之油",
+          "description": "使用於目標武器上，每5秒為施法者恢復5點法力，並使造成的治療效果最多提高10點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/minor-mana-oil/"
+        }
+      },
+      "requires": "Runed Silver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/minor-mana-oil/"
+      },
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "quantity": 1
+        },
+        {
+          "name": "Maple Seed",
+          "quantity": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "lesser-wizard-oil",
+      "name": "Lesser Wizard Oil",
+      "icon": "inv_potion_103.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 200,
+      "description": "While applied to target weapon it increases spell damage and healing by up to 16. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "次級巫師之油",
+          "description": "使用於目標武器上，使法術傷害與治療效果最多提高16點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/lesser-wizard-oil/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/lesser-wizard-oil/"
+      },
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        },
+        {
+          "name": "Stranglethorn Seed",
+          "quantity": 2
+        },
+        {
+          "name": "Leaded Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "lesser-mana-oil",
+      "name": "Lesser Mana Oil",
+      "icon": "inv_potion_99.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 250,
+      "description": "While applied to target weapon it restores 10 mana to the caster every 5 seconds and increases healing by up to 20. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "次級法力之油",
+          "description": "使用於目標武器上，每5秒為施法者恢復10點法力，並使治療效果最多提高20點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/lesser-mana-oil/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/lesser-mana-oil/"
+      },
+      "materials": [
+        {
+          "name": "Dream Dust",
+          "quantity": 1
+        },
+        {
+          "name": "Purple Lotus",
+          "quantity": 1
+        },
+        {
+          "name": "Crystal Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "wizard-oil",
+      "name": "Wizard Oil",
+      "icon": "inv_potion_104.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 275,
+      "description": "While applied to target weapon it increases spell damage and healing by up to 24. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "巫師之油",
+          "description": "使用於目標武器上，使法術傷害與治療效果最多提高24點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/wizard-oil/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/wizard-oil/"
+      },
+      "materials": [
+        {
+          "name": "Illusion Dust",
+          "quantity": 3
+        },
+        {
+          "name": "Firebloom",
+          "quantity": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "brilliant-mana-oil",
+      "name": "Brilliant Mana Oil",
+      "icon": "inv_potion_100.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "While applied to target weapon it restores 15 mana to the caster every 5 seconds and increases the effect of healing spells by up to 30. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "卓越法力之油",
+          "description": "使用於目標武器上，每5秒為施法者恢復15點法力，並使治療法術的效果最多提高30點。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/brilliant-mana-oil/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/brilliant-mana-oil/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Purple Lotus",
+          "quantity": 3
+        },
+        {
+          "name": "Imbued Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "brilliant-wizard-oil",
+      "name": "Brilliant Wizard Oil",
+      "icon": "inv_potion_105.jpg",
+      "category": "Wizard Oils",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "While applied to target weapon it increases spell damage and healing by up to 36 and increases Spell Critical chance by 1%. Lasts for 30 minutes.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "卓越巫師之油",
+          "description": "使用於目標武器上，使法術傷害和治療效果最多提高36點，並使法術致命一擊機率提高1%。持續30分鐘。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/brilliant-wizard-oil/"
+        }
+      },
+      "requires": "Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/brilliant-wizard-oil/"
+      },
+      "materials": [
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Firebloom",
+          "quantity": 3
+        },
+        {
+          "name": "Imbued Vial",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "runed-copper-rod",
+      "name": "Runed Copper Rod",
+      "icon": "inv_staff_goldfeathered_01.jpg",
+      "category": "Runed Enchanting Rods",
+      "status": "confirmed",
+      "skill": 1,
+      "description": "Tool required for enchanting.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "符文銅棒",
+          "description": "附魔所需的工具。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/runed-copper-rod/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/runed-copper-rod/"
+      },
+      "materials": [
+        {
+          "name": "Copper Rod",
+          "quantity": 1
+        },
+        {
+          "name": "Mote of Magic",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "runed-silver-rod",
+      "name": "Runed Silver Rod",
+      "icon": "inv_staff_01.jpg",
+      "category": "Runed Enchanting Rods",
+      "status": "confirmed",
+      "description": "Tool required for enchanting. Also works as a Runed Copper Rod.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "符文銀棒",
+          "description": "附魔所需的工具，也可當作符文銅棒使用。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/runed-silver-rod/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/runed-silver-rod/"
+      },
+      "materials": [
+        {
+          "name": "Silver Rod",
+          "quantity": 1
+        },
+        {
+          "name": "Strange Dust",
+          "quantity": 3
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Shadowgem",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "runed-golden-rod",
+      "name": "Runed Golden Rod",
+      "icon": "inv_staff_10.jpg",
+      "category": "Runed Enchanting Rods",
+      "status": "confirmed",
+      "skill": 150,
+      "description": "Tool required for enchanting. Also works as a Runed Silver Rod.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "符文金棒",
+          "description": "附魔所需的工具，也可當作符文銀棒使用。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/runed-golden-rod/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/runed-golden-rod/"
+      },
+      "materials": [
+        {
+          "name": "Golden Rod",
+          "quantity": 1
+        },
+        {
+          "name": "Iridescent Pearl",
+          "quantity": 1
+        },
+        {
+          "name": "Greater Astral Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Soul Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "runed-truesilver-rod",
+      "name": "Runed Truesilver Rod",
+      "icon": "inv_staff_11.jpg",
+      "category": "Runed Enchanting Rods",
+      "status": "confirmed",
+      "description": "Tool required for enchanting. Also works as a Runed Golden Rod.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "符文真銀棒",
+          "description": "附魔所需的工具，也可當作符文金棒使用。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/runed-truesilver-rod/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/runed-truesilver-rod/"
+      },
+      "materials": [
+        {
+          "name": "Truesilver Rod",
+          "quantity": 1
+        },
+        {
+          "name": "Black Pearl",
+          "quantity": 1
+        },
+        {
+          "name": "Greater Mystic Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "runed-arcanite-rod",
+      "name": "Runed Arcanite Rod",
+      "icon": "inv_wand_09.jpg",
+      "category": "Runed Enchanting Rods",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Tool required for enchanting. Also works as a Runed Truesilver Rod.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "符文奧金棒",
+          "description": "附魔所需的工具，也可當作符文真銀棒使用。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/runed-arcanite-rod/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/runed-arcanite-rod/"
+      },
+      "materials": [
+        {
+          "name": "Arcanite Rod",
+          "quantity": 1
+        },
+        {
+          "name": "Golden Pearl",
+          "quantity": 1
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 10
+        },
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 4
+        },
+        {
+          "name": "Small Brilliant Shard",
+          "quantity": 4
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "dust-to-motes",
+      "name": "Dust to Motes",
+      "icon": "inv_elemental_mote_mana.jpg",
+      "category": "Reagents",
+      "status": "confirmed",
+      "skill": 1,
+      "description": "Divides 1 Strange Dust into 3 Motes of Magic.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "塵化微粒",
+          "description": "把1堆奇異之塵分成3個魔法微粒。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/dust-to-motes/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "yield": 3,
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/dust-to-motes/"
+      },
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchanted-leather",
+      "name": "Enchanted Leather",
+      "icon": "inv_misc_rune_05.jpg",
+      "category": "Reagents",
+      "status": "confirmed",
+      "skill": 250,
+      "description": "Crafting material made from Rugged Leather.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "魔化皮",
+          "description": "以硬甲皮製成的製作材料。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchanted-leather/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchanted-leather/"
+      },
+      "materials": [
+        {
+          "name": "Rugged Leather",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Eternal Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "enchanted-thorium",
+      "name": "Enchanted Thorium",
+      "icon": "inv_ingot_eternium.jpg",
+      "category": "Reagents",
+      "status": "confirmed",
+      "description": "Makes an Enchanted Thorium Bar, a crafting material.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "魔化瑟銀",
+          "description": "製成附魔瑟銀錠，一種製作材料。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/enchanted-thorium/"
+        }
+      },
+      "requires": "Runed Truesilver Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/enchanted-thorium/"
+      },
+      "materials": [
+        {
+          "name": "Thorium Bar",
+          "quantity": 1
+        },
+        {
+          "name": "Dream Dust",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "lesser-magic-wand",
+      "name": "Lesser Magic Wand",
+      "icon": "inv_staff_02.jpg",
+      "category": "Wands",
+      "status": "confirmed",
+      "description": "12–22 Arcane Damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "次級魔法杖",
+          "description": "12–22 秘法傷害。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/lesser-magic-wand/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/lesser-magic-wand/"
+      },
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "greater-magic-wand",
+      "name": "Greater Magic Wand",
+      "icon": "inv_staff_07.jpg",
+      "category": "Wands",
+      "status": "confirmed",
+      "skill": 70,
+      "description": "22–41 Arcane Damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "強效魔法杖",
+          "description": "22–41 秘法傷害。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/greater-magic-wand/"
+        }
+      },
+      "requires": "Runed Copper Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/greater-magic-wand/"
+      },
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "lesser-mystic-wand",
+      "name": "Lesser Mystic Wand",
+      "icon": "inv_staff_02.jpg",
+      "category": "Wands",
+      "status": "confirmed",
+      "skill": 155,
+      "description": "23–43 Arcane Damage, +4 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "次級秘法魔杖",
+          "description": "23–43 秘法傷害、+4 智力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/lesser-mystic-wand/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/lesser-mystic-wand/"
+      },
+      "materials": [
+        {
+          "name": "Star Wood",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Mystic Essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "greater-mystic-wand",
+      "name": "Greater Mystic Wand",
+      "icon": "inv_wand_07.jpg",
+      "category": "Wands",
+      "status": "confirmed",
+      "skill": 175,
+      "description": "40–76 Arcane Damage.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "強效秘法杖",
+          "description": "40–76 秘法傷害。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/greater-mystic-wand/"
+        }
+      },
+      "requires": "Runed Golden Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/greater-mystic-wand/"
+      },
+      "materials": [
+        {
+          "name": "Star Wood",
+          "quantity": 1
+        },
+        {
+          "name": "Lesser Mystic Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Vision Dust",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "brilliant-wand",
+      "name": "Brilliant Wand",
+      "icon": "inv_wand_07.jpg",
+      "category": "Wands",
+      "status": "confirmed",
+      "skill": 275,
+      "description": "50–93 Fire Damage, +7 Intellect.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "光輝魔杖",
+          "description": "50–93 火焰傷害、+7 智力。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/enchanting/brilliant-wand/"
+        }
+      },
+      "requires": "Arcane Forge and Runed Arcanite Rod",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/enchanting/brilliant-wand/"
+      },
+      "materials": [
+        {
+          "name": "Greater Eternal Essence",
+          "quantity": 1
+        },
+        {
+          "name": "Illusion Dust",
+          "quantity": 3
+        },
+        {
+          "name": "Large Brilliant Shard",
+          "quantity": 2
+        },
+        {
+          "name": "Star Wood",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

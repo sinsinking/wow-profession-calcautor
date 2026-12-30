@@ -81,6 +81,14 @@ export function groupRecipes(recipes) {
   return [...groups].map(([category, items]) => ({ category, recipes: items }));
 }
 
+/** Steps of a profession's leveling route, each paired with its recipe. */
+export function routeSteps(profession, recipe) {
+  const byId = new Map(profession.recipes.map((r) => [r.id, r]));
+  return (profession.levelingRoute?.steps ?? [])
+    .filter((step) => byId.has(step.recipe) && (!recipe || step.recipe === recipe.id))
+    .map((step) => ({ ...step, recipe: byId.get(step.recipe) }));
+}
+
 export function formatShoppingList(entries, language = 'en') {
   const l = createLocalizer(language);
   const headers = entries.map(
