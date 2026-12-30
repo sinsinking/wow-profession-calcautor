@@ -1,0 +1,313 @@
+{
+  "id": "alchemy",
+  "name": "Alchemy",
+  "icons": { "Flasks": "flask", "Potions": "potion" },
+  "recipes": [
+    {
+      "id": "flask-of-supreme-power",
+      "name": "Flask of Supreme Power",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Up to +150 spell damage for 2 hours.",
+      "color": "#b58cff",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-supreme-power/"
+      },
+      "materials": [
+        { "name": "Black Lotus", "quantity": 1 },
+        { "name": "Mountain Silversage", "quantity": 6 },
+        { "name": "Dreamfoil", "quantity": 20 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-the-titans",
+      "name": "Flask of the Titans",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+1200 maximum health for 2 hours.",
+      "color": "#e8a04a",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-the-titans/"
+      },
+      "materials": [
+        { "name": "Black Lotus", "quantity": 1 },
+        { "name": "Stonescale Oil", "quantity": 6 },
+        { "name": "Gromsblood", "quantity": 20 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-distilled-wisdom",
+      "name": "Flask of Distilled Wisdom",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+2000 maximum mana for 2 hours.",
+      "color": "#5fb4f0",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-distilled-wisdom/"
+      },
+      "materials": [
+        { "name": "Black Lotus", "quantity": 1 },
+        { "name": "Icecap", "quantity": 6 },
+        { "name": "Dreamfoil", "quantity": 20 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-chromatic-resistance",
+      "name": "Flask of Chromatic Resistance",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+25 resistance to all schools of magic for 2 hours.",
+      "color": "#e07fb8",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-chromatic-resistance/"
+      },
+      "materials": [
+        { "name": "Black Lotus", "quantity": 1 },
+        { "name": "Mountain Silversage", "quantity": 6 },
+        { "name": "Icecap", "quantity": 20 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-natural-accuracy",
+      "name": "Flask of Natural Accuracy",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+30 Stamina, plus +2% hit chance in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
+      "color": "#8fd16a",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-natural-accuracy/"
+      },
+      "materials": [
+        { "name": "Death Lotus", "quantity": 1 },
+        { "name": "Demonsage", "quantity": 12 },
+        { "name": "Golden Sansam", "quantity": 9 },
+        { "name": "Imbued Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-natural-aggression",
+      "name": "Flask of Natural Aggression",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+30 Stamina, plus +2% critical strike chance in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
+      "color": "#e5675a",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-natural-aggression/"
+      },
+      "materials": [
+        { "name": "Death Lotus", "quantity": 1 },
+        { "name": "Demonsage", "quantity": 18 },
+        { "name": "Mountain Silversage", "quantity": 6 },
+        { "name": "Imbued Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-natural-precision",
+      "name": "Flask of Natural Precision",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+30 Stamina, plus 2% reduced chance to be dodged or parried in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
+      "color": "#d9c65a",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-natural-precision/"
+      },
+      "materials": [
+        { "name": "Death Lotus", "quantity": 1 },
+        { "name": "Marefoil", "quantity": 12 },
+        { "name": "Dreamfoil", "quantity": 9 },
+        { "name": "Imbued Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-natural-swiftness",
+      "name": "Flask of Natural Swiftness",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "+30 Stamina, plus +2% haste in Mount Hyjal, Hyjal Summit and Barrow Deeps.",
+      "color": "#4fd1c0",
+      "requires": "Alchemy Lab",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-natural-swiftness/"
+      },
+      "materials": [
+        { "name": "Death Lotus", "quantity": 1 },
+        { "name": "Marefoil", "quantity": 18 },
+        { "name": "Icecap", "quantity": 6 },
+        { "name": "Imbued Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "major-mana-potion",
+      "name": "Major Mana Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 295,
+      "description": "Restores 1350–2250 mana.",
+      "color": "#4f8df0",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/major-mana-potion/"
+      },
+      "materials": [
+        { "name": "Dreamfoil", "quantity": 2 },
+        { "name": "Icecap", "quantity": 1 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "major-rejuvenation-potion",
+      "name": "Major Rejuvenation Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Restores 1440–1760 mana and health.",
+      "color": "#c56ad8",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/major-rejuvenation-potion/"
+      },
+      "materials": [
+        { "name": "Heart of the Wild", "quantity": 1 },
+        { "name": "Golden Sansam", "quantity": 4 },
+        { "name": "Dreamfoil", "quantity": 4 },
+        { "name": "Imbued Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "major-frenzy-potion",
+      "name": "Major Frenzy Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "+80 Attack Power for 30 sec.",
+      "color": "#e5675a",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/major-frenzy-potion/"
+      },
+      "materials": [
+        { "name": "Plaguebloom", "quantity": 2 },
+        { "name": "Blindweed", "quantity": 2 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "major-spellblasting-potion",
+      "name": "Major Spellblasting Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 285,
+      "description": "+47 Spell Damage for 30 sec.",
+      "color": "#9a8cff",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/major-spellblasting-potion/"
+      },
+      "materials": [
+        { "name": "Dreamfoil", "quantity": 2 },
+        { "name": "Mountain Silversage", "quantity": 1 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "major-menders-potion",
+      "name": "Major Mender's Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 280,
+      "description": "+88 Spell Healing for 30 sec.",
+      "color": "#7fd89a",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/major-menders-potion/"
+      },
+      "materials": [
+        { "name": "Dreamfoil", "quantity": 2 },
+        { "name": "Sungrass", "quantity": 1 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "greater-fire-protection-potion",
+      "name": "Greater Fire Protection Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Absorbs 1950–3250 fire damage for 2 min.",
+      "color": "#f08a3c",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/greater-fire-protection-potion/"
+      },
+      "materials": [
+        { "name": "Elemental Fire", "quantity": 1 },
+        { "name": "Dreamfoil", "quantity": 1 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "greater-nature-protection-potion",
+      "name": "Greater Nature Protection Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 290,
+      "description": "Absorbs 1950–3250 nature damage for 2 min.",
+      "color": "#a3c94a",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/greater-nature-protection-potion/"
+      },
+      "materials": [
+        { "name": "Elemental Earth", "quantity": 1 },
+        { "name": "Dreamfoil", "quantity": 1 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "living-action-potion",
+      "name": "Living Action Potion",
+      "category": "Potions",
+      "status": "confirmed",
+      "skill": 285,
+      "description": "Immunity to stun and movement impairing effects for 5 sec.",
+      "color": "#e6d9a8",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/living-action-potion/"
+      },
+      "materials": [
+        { "name": "Icecap", "quantity": 2 },
+        { "name": "Mountain Silversage", "quantity": 2 },
+        { "name": "Heart of the Wild", "quantity": 2 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    }
+  ]
+}

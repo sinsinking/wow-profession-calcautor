@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Calculate the materials needed to craft items in WoW Forever." />
+    <meta name="theme-color" content="#12110f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>WoW Forever Profession Calculator</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <img class="logo" src="/favicon.svg" alt="" width="40" height="40" />
+        <div>
+          <p class="eyebrow">WoW Forever</p>
+          <h1>Profession Calculator</h1>
+        </div>
+      </div>
+    </header>
+
+    <main class="shell layout">
+      <section class="panel picker" aria-label="Choose a recipe">
+        <div class="field">
+          <label for="profession">Profession</label>
+          <select id="profession"></select>
+        </div>
+
+        <div class="field item-select-field">
+          <label for="item-select">Item</label>
+          <select id="item-select"></select>
+        </div>
+
+        <div class="field item-list-field" role="group" aria-labelledby="item-label">
+          <span class="label" id="item-label">Item</span>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search items or materials"
+            aria-label="Search items or materials"
+            autocomplete="off"
+          />
+          <div id="item-list" class="item-list"></div>
+        </div>
+      </section>
+
+      <section class="panel result" aria-labelledby="recipe-name">
+        <div class="recipe-head">
+          <span id="recipe-icon" class="icon icon-lg" aria-hidden="true"></span>
+          <div class="recipe-title">
+            <h2 id="recipe-name"></h2>
+            <p id="recipe-meta" class="meta"></p>
+          </div>
+          <span id="status" class="badge"></span>
+        </div>
+        <p id="recipe-desc" class="desc"></p>
+        <p id="example-warning" class="warning" hidden>
+          <strong>Example data.</strong> These materials and amounts are placeholders and have not been
+          confirmed for WoW Forever.
+        </p>
+
+        <div class="field quantity-field">
+          <label for="quantity">Quantity <span class="hint">(number of crafts)</span></label>
+          <div class="quantity-row">
+            <div class="stepper">
+              <button type="button" id="decrease" aria-label="Decrease quantity">−</button>
+              <input id="quantity" type="text" inputmode="numeric" autocomplete="off" value="1" aria-describedby="quantity-error" />
+              <button type="button" id="increase" aria-label="Increase quantity">+</button>
+            </div>
+            <div class="presets" role="group" aria-label="Quick quantities">
+              <button type="button" data-qty="1">1</button>
+              <button type="button" data-qty="5">5</button>
+              <button type="button" data-qty="10">10</button>
+              <button type="button" data-qty="20">20</button>
+            </div>
+          </div>
+          <p id="quantity-error" class="error" role="alert" hidden></p>
+        </div>
+
+        <div id="materials-section">
+          <div class="materials-head">
+            <h3>Materials needed</h3>
+            <p id="summary" class="summary" aria-live="polite"></p>
+          </div>
+          <table class="materials">
+            <thead>
+              <tr>
+                <th scope="col">Material</th>
+                <th scope="col" class="num calc-col">Each × qty</th>
+                <th scope="col" class="num">Total</th>
+              </tr>
+            </thead>
+            <tbody id="materials"></tbody>
+          </table>
+          <div class="actions">
+            <button type="button" id="copy" class="secondary">Copy list</button>
+            <span id="copy-status" class="hint" role="status"></span>
+          </div>
+        </div>
+
+        <p id="source" class="source"></p>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      Fan-made calculator. Not affiliated with Blizzard Entertainment.
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
