@@ -3,6 +3,7 @@ import { professions } from './data/index.js';
 import {
   MAX_QUANTITY,
   MIN_QUANTITY,
+  combineMaterials,
   filterRecipes,
   formatShoppingList,
   groupRecipes,
@@ -10,12 +11,12 @@ import {
   itemsPerCraft,
   parseQuantity,
   safeSourceUrl,
-  scaleMaterials,
 } from './calculator.js';
+import { createLocalizer, loadLanguage, saveLanguage } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
-const numberFormat = new Intl.NumberFormat('en-US');
-const fmt = (n) => numberFormat.format(n);
+const storage = () => window.localStorage;
+const PRESETS = [1, 5, 10, 20];
 
 const ICONS = {
   flask: [
@@ -32,13 +33,27 @@ const ICONS = {
   ],
 };
 
-const state = {
-  profession: professions[0],
-  recipe: professions[0].recipes[0],
+const createEntry = (profession, recipe) => ({
+  key: `${profession.id}/${recipe.id}`,
+  profession,
+  recipe,
   quantity: 1,
   lastValid: 1,
+  input: '1',
+});
+
+const state = {
+  language: loadLanguage(storage),
+  profession: professions[0],
+  // Selected items stay selected when another profession is browsed.
+  entries: [createEntry(professions[0], professions[0].recipes[0])],
   query: '',
+  pickerOpen: false,
 };
+
+let l;
+let t;
+let fmt;
 
 function el(tag, props = {}, children = []) {
   const node = document.createElement(tag);
@@ -47,76 +62,116 @@ function el(tag, props = {}, children = []) {
   return node;
 }
 
-function paintIcon(node, recipe) {
-  const shape = ICONS[state.profession.icons?.[recipe.category]] ?? ICONS.gem;
+function aria(node, attrs) {
+  for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value);
+  return node;
+}
+
+function button(className, text, label, onClick) {
+  const node = el('button', { type: 'button', className, textContent: text });
+  if (label) node.setAttribute('aria-label', label);
+  node.addEventListener('click', onClick);
+  return node;
+}
+
+function makeIcon(profession, recipe, className = 'icon') {
+  const node = aria(el('span', { className }), { 'aria-hidden': 'true' });
+  const shape = ICONS[profession.icons?.[recipe.category]] ?? ICONS.gem;
   const ns = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
+  const svg = aria(document.createElementNS(ns, 'svg'), { viewBox: '0 0 24 24' });
   for (const [d, filled] of shape) {
-    const path = document.createElementNS(ns, 'path');
-    path.setAttribute('d', d);
-    path.setAttribute('fill', filled ? 'currentColor' : 'none');
-    path.setAttribute('stroke', 'currentColor');
-    path.setAttribute('stroke-width', '1.6');
-    path.setAttribute('stroke-linecap', 'round');
-    path.setAttribute('stroke-linejoin', 'round');
-    svg.append(path);
+    svg.append(
+      aria(document.createElementNS(ns, 'path'), {
+        d,
+        fill: filled ? 'currentColor' : 'none',
+        stroke: 'currentColor',
+        'stroke-width': '1.6',
+        'stroke-linecap': 'round',
+        'stroke-linejoin': 'round',
+      }),
+    );
   }
   node.style.setProperty('--tint', recipe.color ?? '#e3b866');
-  node.replaceChildren(svg);
+  node.append(svg);
+  return node;
+}
+
+const exampleBadge = (text) => el('span', { className: 'badge badge-example', textContent: text });
+
+const warning = (text) =>
+  el('p', { className: 'warning' }, [el('strong', { textContent: t.exampleWarningTitle }), ' ', text]);
+
+const findEntry = (profession, recipe) =>
+  state.entries.find((e) => e.profession === profession && e.recipe === recipe);
+
+const groupLabel = (group) => l.category(state.profession, group.recipes[0].category);
+
+function applyLanguage() {
+  l = createLocalizer(state.language);
+  t = l.t;
+  const numberFormat = new Intl.NumberFormat(t.locale);
+  fmt = (n) => numberFormat.format(n);
+
+  document.documentElement.lang = state.language;
+  document.title = t.title;
+  document.querySelector('meta[name="description"]').content = t.metaDescription;
+  for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = t[node.dataset.i18n];
+  for (const node of document.querySelectorAll('[data-i18n-label]')) {
+    node.setAttribute('aria-label', t[node.dataset.i18nLabel]);
+  }
+  $('search').placeholder = t.search;
+  for (const node of document.querySelectorAll('[data-lang]')) {
+    node.setAttribute('aria-pressed', String(node.dataset.lang === state.language));
+  }
+
+  renderProfessions();
+  renderItemList();
+  renderSelection();
+  renderMaterials();
 }
 
 function renderProfessions() {
   $('profession').replaceChildren(
-    ...professions.map((p) => el('option', { value: p.id, textContent: p.name })),
+    ...professions.map((p) => el('option', { value: p.id, textContent: l.profession(p) })),
   );
   $('profession').value = state.profession.id;
 }
 
-function renderItemSelect() {
-  $('item-select').replaceChildren(
-    ...groupRecipes(state.profession.recipes).map((group) =>
-      el(
-        'optgroup',
-        { label: group.category },
-        group.recipes.map((r) =>
-          el('option', { value: r.id, textContent: isConfirmed(r) ? r.name : `${r.name} (example data)` }),
-        ),
-      ),
-    ),
-  );
-  $('item-select').value = state.recipe.id;
+// Only affects narrow screens; the list is always open on desktop.
+function renderPickerToggle() {
+  $('picker-toggle').textContent = state.pickerOpen ? t.closePicker : t.openPicker;
+  $('picker-toggle').setAttribute('aria-expanded', String(state.pickerOpen));
+  $('picker-body').classList.toggle('is-open', state.pickerOpen);
+}
+
+function searchTerms(recipe) {
+  const p = state.profession;
+  return [l.recipe(recipe), l.category(p, recipe.category), ...recipe.materials.map((m) => l.material(p, m.name))];
 }
 
 function renderItemList() {
-  const groups = groupRecipes(filterRecipes(state.profession.recipes, state.query));
+  const groups = groupRecipes(filterRecipes(state.profession.recipes, state.query, searchTerms));
   if (groups.length === 0) {
-    $('item-list').replaceChildren(
-      el('p', { className: 'empty', textContent: `No items match “${state.query.trim()}”.` }),
-    );
+    $('item-list').replaceChildren(el('p', { className: 'empty', textContent: t.noMatch(state.query.trim()) }));
     return;
   }
   $('item-list').replaceChildren(
     ...groups.map((group) =>
       el('div', { className: 'group' }, [
-        el('p', { className: 'group-title', textContent: group.category }),
+        el('p', { className: 'group-title', textContent: groupLabel(group) }),
         el(
           'ul',
           {},
           group.recipes.map((recipe) => {
-            const icon = el('span', { className: 'icon' });
-            icon.setAttribute('aria-hidden', 'true');
-            paintIcon(icon, recipe);
-            const button = el('button', { type: 'button', className: 'item' }, [
-              icon,
-              el('span', { className: 'item-name', textContent: recipe.name }),
-            ]);
-            if (!isConfirmed(recipe)) {
-              button.append(el('span', { className: 'badge badge-example', textContent: 'Example' }));
-            }
-            button.dataset.id = recipe.id;
-            button.addEventListener('click', () => selectRecipe(recipe.id));
-            return el('li', {}, [button]);
+            const item = button('item', '', null, () => toggleRecipe(recipe));
+            item.append(
+              aria(el('span', { className: 'check' }), { 'aria-hidden': 'true' }),
+              makeIcon(state.profession, recipe),
+              el('span', { className: 'item-name', textContent: l.recipe(recipe) }),
+            );
+            if (!isConfirmed(recipe)) item.append(exampleBadge(t.exampleShort));
+            item.dataset.id = recipe.id;
+            return el('li', {}, [item]);
           }),
         ),
       ]),
@@ -126,105 +181,229 @@ function renderItemList() {
 }
 
 function markSelected() {
-  for (const button of $('item-list').querySelectorAll('.item')) {
-    button.setAttribute('aria-pressed', String(button.dataset.id === state.recipe.id));
+  const ids = new Set(state.entries.filter((e) => e.profession === state.profession).map((e) => e.recipe.id));
+  for (const item of $('item-list').querySelectorAll('.item')) {
+    item.setAttribute('aria-pressed', String(ids.has(item.dataset.id)));
   }
 }
 
-function renderRecipe() {
-  const { recipe, profession } = state;
+function buildCard(entry, index) {
+  const { recipe, profession } = entry;
+  const name = l.recipe(recipe);
   const confirmed = isConfirmed(recipe);
-  paintIcon($('recipe-icon'), recipe);
-  $('recipe-name').textContent = recipe.name;
-  $('recipe-meta').textContent = [
-    recipe.skill ? `${profession.name} ${recipe.skill}` : profession.name,
-    recipe.category,
-    recipe.requires ? `Requires ${recipe.requires}` : null,
+  const professionName = l.profession(profession);
+
+  const meta = el('p', { className: 'meta' });
+  [
+    recipe.skill ? `${professionName} ${recipe.skill}` : professionName,
+    recipe.category ? l.category(profession, recipe.category) : null,
+    recipe.requires ? t.requires(l.requires(profession, recipe.requires)) : null,
   ]
     .filter(Boolean)
-    .map((part) => part.replaceAll(' ', '\u00a0'))
-    .join(' · ');
+    .forEach((part, i) => meta.append(i ? ' · ' : '', el('span', { className: 'nowrap', textContent: part })));
 
-  $('status').textContent = confirmed ? 'Confirmed recipe' : 'Example data';
-  $('status').className = `badge ${confirmed ? 'badge-confirmed' : 'badge-example'}`;
-  $('example-warning').hidden = confirmed;
+  const remove = button('remove', '×', t.remove(name), () => {
+    removeEntry(entry);
+    const remaining = $('selected-list').querySelectorAll('.remove');
+    const next = remaining[Math.min(index, remaining.length - 1)];
+    (next ?? visiblePicker()).focus();
+  });
+  remove.title = t.remove(name);
 
-  $('recipe-desc').textContent = recipe.description ?? '';
-  $('recipe-desc').hidden = !recipe.description;
+  const body = el('div', { className: 'recipe-body' }, [
+    el('div', { className: 'recipe-title' }, [
+      el('h3', { textContent: name }),
+      confirmed ? el('span', { className: 'badge badge-confirmed', textContent: t.confirmed }) : exampleBadge(t.example),
+    ]),
+    meta,
+  ]);
+  const description = l.description(recipe);
+  if (description) body.append(el('p', { className: 'desc', textContent: description }));
 
-  const source = $('source');
-  source.replaceChildren();
-  source.hidden = !recipe.source?.label;
-  if (recipe.source?.label) {
-    const url = safeSourceUrl(recipe.source.url);
-    source.append(
-      'Source: ',
-      url
-        ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', textContent: recipe.source.label })
-        : recipe.source.label,
-    );
+  const errorId = `quantity-error-${index}`;
+  const error = aria(el('p', { id: errorId, className: 'error', hidden: true }), { role: 'alert' });
+  const input = aria(el('input', { type: 'text', inputMode: 'numeric', autocomplete: 'off', value: entry.input }), {
+    'aria-label': t.quantityFor(name),
+    'aria-describedby': errorId,
+  });
+  const step = (delta) => setQuantity((entry.quantity ?? entry.lastValid) + delta);
+  const decrease = button('', '−', t.decrease(name), () => step(-1));
+  const increase = button('', '+', t.increase(name), () => step(1));
+  const presets = PRESETS.map((n) => button('', String(n), null, () => setQuantity(n)));
+  const presetGroup = aria(el('div', { className: 'presets' }, presets), {
+    role: 'group',
+    'aria-label': t.presets(name),
+  });
+  const makes = el('p', { className: 'hint', hidden: itemsPerCraft(recipe) === 1 });
+
+  function sync() {
+    const valid = entry.quantity !== null;
+    input.setAttribute('aria-invalid', String(!valid));
+    error.hidden = valid;
+    error.textContent = valid ? '' : t.quantityError(MIN_QUANTITY, fmt(MAX_QUANTITY));
+    decrease.disabled = valid && entry.quantity <= MIN_QUANTITY;
+    increase.disabled = valid && entry.quantity >= MAX_QUANTITY;
+    presets.forEach((node, i) => node.setAttribute('aria-pressed', String(PRESETS[i] === entry.quantity)));
+    makes.textContent = valid ? t.makes(fmt(itemsPerCraft(recipe) * entry.quantity)) : '';
   }
+
+  function setQuantity(value) {
+    entry.quantity = Math.min(MAX_QUANTITY, Math.max(MIN_QUANTITY, value));
+    entry.lastValid = entry.quantity;
+    entry.input = input.value = String(entry.quantity);
+    sync();
+    renderMaterials();
+  }
+
+  input.addEventListener('input', () => {
+    entry.input = input.value;
+    entry.quantity = parseQuantity(input.value);
+    if (entry.quantity !== null) entry.lastValid = entry.quantity;
+    sync();
+    renderMaterials();
+  });
+  input.addEventListener('focus', () => input.select());
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      step(e.key === 'ArrowUp' ? 1 : -1);
+    }
+  });
+  sync();
+
+  const card = el('li', { className: 'recipe' }, [
+    el('div', { className: 'recipe-head' }, [makeIcon(profession, recipe, 'icon icon-lg'), body, remove]),
+  ]);
+  card.dataset.id = recipe.id;
+  if (!confirmed) card.append(warning(t.exampleWarning));
+  card.append(
+    el('div', { className: 'quantity-row' }, [el('div', { className: 'stepper' }, [decrease, input, increase]), presetGroup]),
+    makes,
+    error,
+  );
+
+  return card;
 }
 
-function renderMaterials() {
-  const { recipe, quantity } = state;
-  const valid = quantity !== null;
-  $('quantity').setAttribute('aria-invalid', String(!valid));
-  $('quantity-error').hidden = valid;
-  $('quantity-error').textContent = valid
-    ? ''
-    : `Enter a whole number from ${MIN_QUANTITY} to ${fmt(MAX_QUANTITY)}.`;
-  $('materials-section').hidden = !valid;
-  $('decrease').disabled = valid && quantity <= MIN_QUANTITY;
-  $('increase').disabled = valid && quantity >= MAX_QUANTITY;
-  for (const button of document.querySelectorAll('[data-qty]')) {
-    button.setAttribute('aria-pressed', String(Number(button.dataset.qty) === quantity));
-  }
-  clearCopyStatus();
-  if (!valid) {
-    $('materials').replaceChildren();
-    return;
-  }
+function renderSelection() {
+  const any = state.entries.length > 0;
+  $('empty-state').hidden = any;
+  $('selection').hidden = !any;
+  $('materials-section').hidden = !any;
+  $('selected-list').replaceChildren(...state.entries.map(buildCard));
+  if (!any) state.pickerOpen = true;
+  renderPickerToggle();
+  renderSources();
+  markSelected();
+}
 
-  const crafts = `${fmt(quantity)} ${quantity === 1 ? 'craft' : 'crafts'}`;
-  const perCraft = itemsPerCraft(recipe);
-  $('summary').textContent = perCraft === 1 ? `For ${crafts}` : `For ${crafts} (${fmt(perCraft * quantity)} items)`;
+const link = (url, text) =>
+  url ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', textContent: text }) : text;
 
-  $('materials').replaceChildren(
-    ...scaleMaterials(recipe, quantity).map((m) =>
-      el('tr', {}, [
-        el('th', { scope: 'row', textContent: m.name }),
-        el('td', { className: 'num calc-col', textContent: `${fmt(m.perCraft)} × ${fmt(quantity)}` }),
-        el('td', { className: 'num total', textContent: fmt(m.total) }),
-      ]),
-    ),
+/** Lists each source once, with a link per item when several items share it. */
+function renderSources() {
+  const groups = new Map();
+  for (const { profession, recipe } of state.entries) {
+    const source = l.source(profession, recipe);
+    if (!source) continue;
+    if (!groups.has(source.label)) groups.set(source.label, []);
+    groups.get(source.label).push({ name: l.recipe(recipe), url: safeSourceUrl(source.url) });
+  }
+  $('sources').hidden = groups.size === 0;
+  $('sources').replaceChildren(
+    ...[...groups].map(([label, items]) => {
+      const line = el('p', { className: 'source' }, [t.source]);
+      if (items.length === 1) {
+        line.append(link(items[0].url, label));
+        return line;
+      }
+      line.append(label, ' (');
+      items.forEach((item, i) => line.append(i ? t.listSeparator : '', link(item.url, item.name)));
+      line.append(')');
+      return line;
+    }),
   );
 }
 
-function selectRecipe(id) {
-  state.recipe = state.profession.recipes.find((r) => r.id === id) ?? state.recipe;
-  $('item-select').value = state.recipe.id;
-  markSelected();
-  renderRecipe();
+function breakdown(row) {
+  const parts = [];
+  row.parts.forEach((part, i) => {
+    if (i) parts.push(' + ');
+    parts.push(
+      el('span', {
+        className: 'nowrap',
+        textContent: `${fmt(part.perCraft)} × ${fmt(part.quantity)}`,
+        title: l.recipe(part.recipe),
+      }),
+    );
+  });
+  return parts;
+}
+
+function renderMaterials() {
+  clearCopyStatus();
+  const { entries } = state;
+  const combined = entries.length > 1;
+  const valid = entries.every((e) => e.quantity !== null);
+  $('materials-title').textContent = combined ? t.combinedMaterials : t.materialsNeeded;
+  $('calc-head').textContent = combined ? t.breakdown : t.each;
+  document.querySelector('.materials').classList.toggle('is-combined', combined);
+  $('fix-quantities').hidden = valid;
+  $('materials-body').hidden = !valid;
+  $('summary').textContent = '';
+  $('materials').replaceChildren();
+  if (!valid || entries.length === 0) return;
+
+  const crafts = entries.reduce((sum, e) => sum + e.quantity, 0);
+  if (combined) {
+    $('summary').textContent = t.forItems(entries.length, crafts, fmt);
+  } else {
+    const perCraft = itemsPerCraft(entries[0].recipe);
+    $('summary').textContent = t.forCrafts(crafts, fmt) + (perCraft === 1 ? '' : t.madeItems(fmt(perCraft * crafts)));
+  }
+
+  const unconfirmed = entries.filter((e) => !isConfirmed(e.recipe)).map((e) => l.recipe(e.recipe));
+  $('totals-warning').hidden = unconfirmed.length === 0;
+  $('totals-warning').replaceChildren(
+    el('strong', { textContent: t.exampleWarningTitle }),
+    ' ',
+    t.totalsWarning(unconfirmed.join(t.listSeparator)),
+  );
+
+  $('materials').replaceChildren(
+    ...combineMaterials(entries).map((row) => {
+      const name = el('th', { scope: 'row' }, [el('span', { className: 'material-name', textContent: l.combinedMaterial(row) })]);
+      if (!row.confirmed) name.append(' ', exampleBadge(t.exampleShort));
+      // Shown under the name on narrow screens, where the breakdown column is hidden.
+      if (combined) name.append(el('span', { className: 'calc-inline' }, breakdown(row)));
+      return el('tr', {}, [
+        name,
+        el('td', { className: 'num calc-col' }, breakdown(row)),
+        el('td', { className: 'num total', textContent: fmt(row.total) }),
+      ]);
+    }),
+  );
+}
+
+function visiblePicker() {
+  return $('picker-toggle').offsetParent ? $('picker-toggle') : $('search');
+}
+
+function selectionChanged() {
+  renderSelection();
   renderMaterials();
 }
 
-function selectProfession(id) {
-  state.profession = professions.find((p) => p.id === id) ?? state.profession;
-  state.recipe = state.profession.recipes[0];
-  state.query = '';
-  $('search').value = '';
-  renderItemSelect();
-  renderItemList();
-  renderRecipe();
-  renderMaterials();
+function removeEntry(entry) {
+  state.entries = state.entries.filter((e) => e !== entry);
+  selectionChanged();
 }
 
-function setQuantity(value) {
-  state.quantity = Math.min(MAX_QUANTITY, Math.max(MIN_QUANTITY, value));
-  state.lastValid = state.quantity;
-  $('quantity').value = String(state.quantity);
-  renderMaterials();
+function toggleRecipe(recipe) {
+  const entry = findEntry(state.profession, recipe);
+  if (entry) return removeEntry(entry);
+  state.entries.push(createEntry(state.profession, recipe));
+  selectionChanged();
 }
 
 let copyTimer;
@@ -234,42 +413,45 @@ function clearCopyStatus() {
 }
 
 async function copyList() {
-  const text = formatShoppingList(state.recipe, state.quantity);
-  let message = 'Copied';
+  const text = formatShoppingList(state.entries, state.language);
+  let message = t.copied;
   try {
     await navigator.clipboard.writeText(text);
   } catch {
-    message = 'Copying is blocked in this browser.';
+    message = t.copyBlocked;
   }
   clearCopyStatus();
   $('copy-status').textContent = message;
   copyTimer = setTimeout(clearCopyStatus, 2500);
 }
 
-$('profession').addEventListener('change', (e) => selectProfession(e.target.value));
-$('item-select').addEventListener('change', (e) => selectRecipe(e.target.value));
+for (const node of document.querySelectorAll('[data-lang]')) {
+  node.addEventListener('click', () => {
+    if (node.dataset.lang === state.language) return;
+    state.language = node.dataset.lang;
+    saveLanguage(storage, state.language);
+    applyLanguage();
+  });
+}
+$('profession').addEventListener('change', (e) => {
+  state.profession = professions.find((p) => p.id === e.target.value) ?? state.profession;
+  state.query = '';
+  $('search').value = '';
+  renderItemList();
+});
+$('picker-toggle').addEventListener('click', () => {
+  state.pickerOpen = !state.pickerOpen;
+  renderPickerToggle();
+});
 $('search').addEventListener('input', (e) => {
   state.query = e.target.value;
   renderItemList();
 });
-$('quantity').addEventListener('input', (e) => {
-  state.quantity = parseQuantity(e.target.value);
-  if (state.quantity !== null) state.lastValid = state.quantity;
-  renderMaterials();
+$('clear-all').addEventListener('click', () => {
+  state.entries = [];
+  selectionChanged();
+  visiblePicker().focus();
 });
-$('quantity').addEventListener('focus', (e) => e.target.select());
-$('quantity').addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
-    e.preventDefault();
-    setQuantity((state.quantity ?? state.lastValid) + (e.key === 'ArrowUp' ? 1 : -1));
-  }
-});
-$('decrease').addEventListener('click', () => setQuantity((state.quantity ?? state.lastValid) - 1));
-$('increase').addEventListener('click', () => setQuantity((state.quantity ?? state.lastValid) + 1));
-for (const button of document.querySelectorAll('[data-qty]')) {
-  button.addEventListener('click', () => setQuantity(Number(button.dataset.qty)));
-}
 $('copy').addEventListener('click', copyList);
 
-renderProfessions();
-selectProfession(state.profession.id);
+applyLanguage();

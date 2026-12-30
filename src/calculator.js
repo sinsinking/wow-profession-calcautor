@@ -1,3 +1,5 @@
+import { createLocalizer } from './i18n.js';
+
 export const MIN_QUANTITY = 1;
 export const MAX_QUANTITY = 9999;
 
@@ -39,12 +41,31 @@ export function safeSourceUrl(url) {
   }
 }
 
-export function filterRecipes(recipes, query) {
+/**
+ * Adds up the materials of several entries ({ recipe, quantity }).
+ * Materials are matched on their English name and keep first-seen order.
+ */
+export function combineMaterials(entries) {
+  const combined = new Map();
+  for (const { recipe, profession, quantity } of entries) {
+    for (const { name, perCraft, total } of scaleMaterials(recipe, quantity)) {
+      if (!combined.has(name)) combined.set(name, { name, total: 0, confirmed: true, parts: [] });
+      const row = combined.get(name);
+      row.total += total;
+      row.confirmed &&= isConfirmed(recipe);
+      row.parts.push({ recipe, profession, perCraft, quantity, total });
+    }
+  }
+  return [...combined.values()];
+}
+
+/** Matches English text, plus any extra text `extraTerms` returns for a recipe. */
+export function filterRecipes(recipes, query, extraTerms = () => []) {
   const needle = query.trim().toLowerCase();
   if (!needle) return recipes;
   return recipes.filter((recipe) =>
-    [recipe.name, recipe.category ?? '', ...recipe.materials.map((m) => m.name)].some((text) =>
-      text.toLowerCase().includes(needle),
+    [recipe.name, recipe.category ?? '', ...recipe.materials.map((m) => m.name), ...extraTerms(recipe)].some(
+      (text) => text.toLowerCase().includes(needle),
     ),
   );
 }
@@ -60,10 +81,15 @@ export function groupRecipes(recipes) {
   return [...groups].map(([category, items]) => ({ category, recipes: items }));
 }
 
-export function formatShoppingList(recipe, quantity) {
-  const header = `${recipe.name} [${quantity} ${quantity === 1 ? 'craft' : 'crafts'}]${
-    isConfirmed(recipe) ? '' : ' (example data)'
-  }`;
-  const lines = scaleMaterials(recipe, quantity).map((m) => `- ${m.total} x ${m.name}`);
-  return [header, ...lines].join('\n');
+export function formatShoppingList(entries, language = 'en') {
+  const l = createLocalizer(language);
+  const headers = entries.map(
+    ({ recipe, quantity }) => l.t.copyHeader(l.recipe(recipe), quantity) + (isConfirmed(recipe) ? '' : l.t.copyTag),
+  );
+  const lines = combineMaterials(entries).map((m) => {
+    const name = l.combinedMaterial(m);
+    const tag = entries.length > 1 && !m.confirmed ? l.t.copyTag : '';
+    return `- ${m.total} x ${name}${tag}`;
+  });
+  return (entries.length > 1 ? [...headers, '', l.t.copyCombined, ...lines] : [...headers, ...lines]).join('\n');
 }
