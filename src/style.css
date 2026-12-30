@@ -145,6 +145,7 @@ h3 { font-size: 19px; }
 .recipe-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: start; }
 .recipe-title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.meta span { display: inline-block; }
 .desc { margin-top: 4px; color: #d8cfbf; font-size: 14px; }
 .remove { width: 40px; height: 40px; margin: -8px -8px 0 0; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 24px; line-height: 1; cursor: pointer; }
 .remove:hover { background: var(--raised); color: var(--red); }

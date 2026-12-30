@@ -26,10 +26,12 @@
       "name": "鍊金術",
       "categories": {
         "Flasks": "精煉藥劑",
-        "Potions": "藥水"
+        "Potions": "藥水",
+        "Elixirs": "藥劑"
       },
       "requires": {
-        "Alchemy Lab": "鍊金實驗室"
+        "Alchemy Lab": "鍊金實驗室",
+        "Alchemy Lab and Philosopher's Stone": "鍊金實驗室和點金石"
       },
       "sources": {
         "WoW Forever client data via The Forever Era": "《魔獸世界：永恆》用戶端資料（取自 The Forever Era）"
@@ -162,6 +164,33 @@
         { "name": "Black Lotus", "quantity": 1 },
         { "name": "Mountain Silversage", "quantity": 6 },
         { "name": "Icecap", "quantity": 20 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "flask-of-petrification",
+      "name": "Flask of Petrification",
+      "icon": "inv_potion_26.jpg",
+      "category": "Flasks",
+      "status": "confirmed",
+      "skill": 300,
+      "description": "Turns you to stone for 1 min: immune to all attacks and spells, but unable to attack, move or cast.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "石化精煉藥水",
+          "description": "變為石頭1分鐘，免疫一切攻擊和法術，但無法攻擊、移動或施法。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/flask-of-petrification/"
+        }
+      },
+      "requires": "Alchemy Lab and Philosopher's Stone",
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/flask-of-petrification/"
+      },
+      "materials": [
+        { "name": "Black Lotus", "quantity": 1 },
+        { "name": "Mountain Silversage", "quantity": 10 },
+        { "name": "Stonescale Oil", "quantity": 30 },
         { "name": "Crystal Vial", "quantity": 1 }
       ]
     },
@@ -472,6 +501,31 @@
         { "name": "Icecap", "quantity": 2 },
         { "name": "Mountain Silversage", "quantity": 2 },
         { "name": "Heart of the Wild", "quantity": 2 },
+        { "name": "Crystal Vial", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "elixir-of-the-mongoose",
+      "name": "Elixir of the Mongoose",
+      "icon": "inv_potion_32.jpg",
+      "category": "Elixirs",
+      "status": "confirmed",
+      "skill": 280,
+      "description": "+25 Agility and +2% critical strike chance for 1 hour.",
+      "i18n": {
+        "zh-Hant": {
+          "name": "貓鼬藥劑",
+          "description": "敏捷提高25點，致命一擊機率提高2%，持續1小時。",
+          "sourceUrl": "https://theforeverera.com/zh-tw/recipes/alchemy/elixir-of-the-mongoose/"
+        }
+      },
+      "source": {
+        "label": "WoW Forever client data via The Forever Era",
+        "url": "https://theforeverera.com/en/recipes/alchemy/elixir-of-the-mongoose/"
+      },
+      "materials": [
+        { "name": "Mountain Silversage", "quantity": 2 },
+        { "name": "Plaguebloom", "quantity": 2 },
         { "name": "Crystal Vial", "quantity": 1 }
       ]
     }

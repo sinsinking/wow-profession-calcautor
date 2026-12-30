@@ -55,7 +55,7 @@ test('untranslated text stays in English', () => {
   assert.equal(zh.description(recipe), 'Heals.');
   assert.equal(zh.material(alchemy, 'New Herb'), 'New Herb');
   assert.equal(zh.material(alchemy, 'constructor'), 'constructor');
-  assert.equal(zh.category(alchemy, 'Elixirs'), 'Elixirs');
+  assert.equal(zh.category(alchemy, 'New Category'), 'New Category');
   assert.equal(zh.profession({ name: 'Cooking' }), 'Cooking');
   assert.deepEqual(zh.source(alchemy, recipe), recipe.source);
 });
